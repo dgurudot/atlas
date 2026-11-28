@@ -998,3 +998,17 @@
 {"symbol":"TTWO_C","exchange":"GPW","status":"ok","logoid":"take-two-interactive-software"}
 {"symbol":"VOX_C","exchange":"GPW","status":"ok","logoid":"voxel"}
 {"symbol":"XTB_C","exchange":"GPW","status":"ok","logoid":"xtb"}
+{"symbol":"MOC_C","exchange":"GPW","status":"ok","logoid":"molecure"}
+{"symbol":"INTL_C","exchange":"GPW","status":"ok","logoid":"intel"}
+{"symbol":"ETFBSPXPL_C","exchange":"GPW","status":"ok","logoid":"agiofunds"}
+{"symbol":"PCO_C","exchange":"GPW","status":"ok","logoid":"pepco"}
+{"symbol":"BTC_C","exchange":"GPW","status":"ok","logoid":"btc-studios"}
+{"symbol":"JRH_C","exchange":"GPW","status":"ok","logoid":"jrh"}
+{"symbol":"TGS_C","exchange":"GPW","status":"ok","logoid":"truegs"}
+{"symbol":"SGN_C","exchange":"GPW","status":"ok","logoid":"sygnity"}
+{"symbol":"1AT_C","exchange":"GPW","status":"ok","logoid":"atal"}
+{"symbol":"TPE_C","exchange":"GPW","status":"ok","logoid":"tauronpe"}
+{"symbol":"ETFPZUW20M40_C","exchange":"GPW","status":"ok","logoid":"pzu-etf-wig20-tr-investment-certificates-etf"}
+{"symbol":"WTN_C","exchange":"GPW","status":"ok","logoid":"wittchen"}
+{"symbol":"VRC_C","exchange":"GPW","status":"ok","logoid":"vercom"}
+{"symbol":"XTP_C","exchange":"GPW","status":"ok","logoid":"xtpl-sa-inh-zy-10"}

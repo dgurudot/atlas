@@ -2704,3 +2704,5 @@
 {"symbol":"RIBE6L","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
 {"symbol":"XBIB11","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
 {"symbol":"DVLT11","exchange":"BMFBOVESPA","status":"ok","logoid":"fii-dvlt-ci"}
+{"symbol":"JEMA39","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
+{"symbol":"SLXB39","exchange":"BMFBOVESPA","status":"ok","logoid":"vaneck"}

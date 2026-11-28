@@ -5847,3 +5847,5 @@
 {"symbol":"BFLR","exchange":"NASDAQ","status":"ok","logoid":"fingermotion"}
 {"symbol":"RMTX","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"CLYD","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"HTOEU","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"HTOEU","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}

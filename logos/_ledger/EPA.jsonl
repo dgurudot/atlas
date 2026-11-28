@@ -4103,3 +4103,5 @@
 {"symbol":"FEUS","exchange":"EPA","status":"nologo","logoid":null}
 {"symbol":"CLAS","exchange":"EPA","status":"nologo","logoid":null}
 {"symbol":"WIDE","exchange":"EPA","status":"ok","logoid":"amundi"}
+{"symbol":"ECMA","exchange":"EPA","status":"ok","logoid":"invesco"}
+{"symbol":"FACE","exchange":"EPA","status":"ok","logoid":"fidelity-advantage"}

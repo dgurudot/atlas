@@ -2861,3 +2861,4 @@
 {"symbol":"ATO","exchange":"BMV","status":"ok","logoid":"atmos-energy"}
 {"symbol":"ELCR/N","exchange":"BMV","status":"ok","logoid":"amundi"}
 {"symbol":"SPGPE","exchange":"BMV","status":"ok","logoid":"invesco"}
+{"symbol":"ANT","exchange":"BMV","status":"nologo","logoid":null}

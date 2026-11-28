@@ -616,3 +616,5 @@
 {"symbol":"NEM","exchange":"BCS","status":"ok","logoid":"newmont"}
 {"symbol":"CFIFTUFP_E0","exchange":"BCS","status":"ok","logoid":"frontal-trust-adm-gen-de-fondos-sa-frontal-trust-xepelin-deu-mex-fi-usd-f"}
 {"symbol":"CVS1","exchange":"BCS","status":"ok","logoid":"cvs-health"}
+{"symbol":"CFIVCBEA_E","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFISLBKA_E","exchange":"BCS","status":"ok","logoid":"singular-asset-managm-adm-gen-fd-sa-oaktree-real-estate-income-a-usd"}

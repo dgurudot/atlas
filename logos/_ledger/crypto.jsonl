@@ -23764,3 +23764,17 @@
 {"symbol":"MONTRA","exchange":"crypto","status":"nologo","logoid":null}
 {"symbol":"ORLYSTOCK","exchange":"crypto","status":"nologo","logoid":null}
 {"symbol":"YINN","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"MONTRA","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}
+{"symbol":"ANTB","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}
+{"symbol":"REROC","exchange":"crypto","status":"failed","logoid":null,"source":"coingecko"}
+{"symbol":"RKSPI","exchange":"crypto","status":"failed","logoid":null,"source":"coingecko"}
+{"symbol":"JIMMY","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}
+{"symbol":"RHONA","exchange":"crypto","status":"failed","logoid":null,"source":"coingecko"}
+{"symbol":"MIHAO","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}
+{"symbol":"RERIC","exchange":"crypto","status":"failed","logoid":null,"source":"coingecko"}
+{"symbol":"WASTED","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}
+{"symbol":"SOQ","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}
+{"symbol":"EXNS","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}
+{"symbol":"VXX","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}
+{"symbol":"YINN","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}
+{"symbol":"EPOL","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}

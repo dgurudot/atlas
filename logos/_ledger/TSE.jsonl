@@ -4309,3 +4309,6 @@
 {"symbol":"663A","exchange":"TSE","status":"nologo","logoid":null}
 {"symbol":"657A","exchange":"TSE","status":"nologo","logoid":null}
 {"symbol":"664A","exchange":"TSE","status":"nologo","logoid":null}
+{"symbol":"667A","exchange":"TSE","status":"nologo","logoid":null}
+{"symbol":"671A","exchange":"TSE","status":"ok","logoid":"nomura"}
+{"symbol":"670A","exchange":"TSE","status":"nologo","logoid":null}

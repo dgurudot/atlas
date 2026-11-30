@@ -3453,3 +3453,4 @@
 {"symbol":"YANT","exchange":"AMEX","status":"ok","logoid":"yieldmax-tsla-option-income-strategy-etf"}
 {"symbol":"IVEA","exchange":"AMEX","status":"nologo","logoid":null}
 {"symbol":"IVEA","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"AFLR","exchange":"AMEX","status":"ok","logoid":"sovereigns"}

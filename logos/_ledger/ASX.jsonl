@@ -2330,3 +2330,6 @@
 {"symbol":"SZH","exchange":"ASX","status":"ok","logoid":"impedimed-ltd"}
 {"symbol":"ADA","exchange":"ASX","status":"ok","logoid":"od6-metals-limited"}
 {"symbol":"EDOO","exchange":"ASX","status":"nologo","logoid":null}
+{"symbol":"MTAL","exchange":"ASX","status":"nologo","logoid":null}
+{"symbol":"ORT","exchange":"ASX","status":"ok","logoid":"vrx-silica-limited"}
+{"symbol":"PIL","exchange":"ASX","status":"ok","logoid":"peppermint-innovation-limited"}

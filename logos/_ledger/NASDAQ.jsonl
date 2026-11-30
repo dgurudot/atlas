@@ -5849,3 +5849,4 @@
 {"symbol":"CLYD","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"HTOEU","exchange":"NASDAQ","status":"nologo","logoid":null}
 {"symbol":"HTOEU","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"POWB","exchange":"NASDAQ","status":"ok","logoid":"solarbank"}

@@ -3454,3 +3454,6 @@
 {"symbol":"IVEA","exchange":"AMEX","status":"nologo","logoid":null}
 {"symbol":"IVEA","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"AFLR","exchange":"AMEX","status":"ok","logoid":"sovereigns"}
+{"symbol":"DRFT","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"CPQL","exchange":"AMEX","status":"ok","logoid":"cp-high-yield-trend-etf"}
+{"symbol":"DRFT","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}

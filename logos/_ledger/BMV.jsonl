@@ -2862,3 +2862,6 @@
 {"symbol":"ELCR/N","exchange":"BMV","status":"ok","logoid":"amundi"}
 {"symbol":"SPGPE","exchange":"BMV","status":"ok","logoid":"invesco"}
 {"symbol":"ANT","exchange":"BMV","status":"nologo","logoid":null}
+{"symbol":"VGNT/N","exchange":"BMV","status":"ok","logoid":"versigent-plc"}
+{"symbol":"NUTX","exchange":"BMV","status":"ok","logoid":"nutex-health"}
+{"symbol":"XWTS/N","exchange":"BMV","status":"ok","logoid":"dws"}

@@ -2706,3 +2706,6 @@
 {"symbol":"DVLT11","exchange":"BMFBOVESPA","status":"ok","logoid":"fii-dvlt-ci"}
 {"symbol":"JEMA39","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
 {"symbol":"SLXB39","exchange":"BMFBOVESPA","status":"ok","logoid":"vaneck"}
+{"symbol":"CENU11","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
+{"symbol":"SCCO34","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
+{"symbol":"BSOC39","exchange":"BMFBOVESPA","status":"ok","logoid":"global-x"}

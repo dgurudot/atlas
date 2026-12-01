@@ -1370,3 +1370,5 @@
 {"symbol":"00420A","exchange":"TWSE","status":"nologo","logoid":null}
 {"symbol":"009833","exchange":"TWSE","status":"nologo","logoid":null}
 {"symbol":"00419A","exchange":"TWSE","status":"nologo","logoid":null}
+{"symbol":"009834","exchange":"TWSE","status":"ok","logoid":"blackrock"}
+{"symbol":"009835","exchange":"TWSE","status":"ok","logoid":"blackrock"}

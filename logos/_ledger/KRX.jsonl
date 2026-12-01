@@ -4457,3 +4457,6 @@
 {"symbol":"0061P0","exchange":"KRX","status":"nologo","logoid":null}
 {"symbol":"0175C0","exchange":"KRX","status":"nologo","logoid":null}
 {"symbol":"238500","exchange":"KRX","status":"ok","logoid":"robo3-ai"}
+{"symbol":"0273G0","exchange":"KRX","status":"nologo","logoid":null}
+{"symbol":"0273T0","exchange":"KRX","status":"ok","logoid":"mirae-asset-sec"}
+{"symbol":"0279G0","exchange":"KRX","status":"ok","logoid":"ace-msci-mexico-synth"}

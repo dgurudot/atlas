@@ -5658,3 +5658,8 @@
 {"symbol":"GELD","exchange":"XETR","status":"ok","logoid":"spdr-sandp500-etf-tr"}
 {"symbol":"GR4M","exchange":"XETR","status":"ok","logoid":"coinshares"}
 {"symbol":"ASWH","exchange":"XETR","status":"ok","logoid":"hanetf-icav-airline-hotel-cruise"}
+{"symbol":"BKC","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"IWLL","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"O630","exchange":"XETR","status":"ok","logoid":"ishares"}
+{"symbol":"IUSG","exchange":"XETR","status":"ok","logoid":"ishares"}
+{"symbol":"QDV7","exchange":"XETR","status":"ok","logoid":"ishares"}

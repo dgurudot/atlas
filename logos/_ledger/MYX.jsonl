@@ -1174,3 +1174,6 @@
 {"symbol":"IOIREIT","exchange":"MYX","status":"nologo","logoid":null}
 {"symbol":"YES","exchange":"MYX","status":"nologo","logoid":null}
 {"symbol":"EMITS","exchange":"MYX","status":"nologo","logoid":null}
+{"symbol":"BTCETF-MYR","exchange":"MYX","status":"nologo","logoid":null}
+{"symbol":"BTCETF-USD","exchange":"MYX","status":"nologo","logoid":null}
+{"symbol":"HALLSON","exchange":"MYX","status":"ok","logoid":"magna-prima-bhd"}

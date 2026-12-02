@@ -662,3 +662,4 @@
 {"symbol":"RECE","exchange":"CSE","status":"ok","logoid":"resource-centrix"}
 {"symbol":"QVT","exchange":"CSE","status":"nologo","logoid":null}
 {"symbol":"VIRO","exchange":"CSE","status":"nologo","logoid":null}
+{"symbol":"TONY","exchange":"CSE","status":"ok","logoid":"hylq-strategy"}

@@ -4312,3 +4312,7 @@
 {"symbol":"667A","exchange":"TSE","status":"nologo","logoid":null}
 {"symbol":"671A","exchange":"TSE","status":"ok","logoid":"nomura"}
 {"symbol":"670A","exchange":"TSE","status":"nologo","logoid":null}
+{"symbol":"684A","exchange":"TSE","status":"nologo","logoid":null}
+{"symbol":"675A","exchange":"TSE","status":"ok","logoid":"blackrock"}
+{"symbol":"683A","exchange":"TSE","status":"ok","logoid":"daiwa-securities-group"}
+{"symbol":"682A","exchange":"TSE","status":"ok","logoid":"simplex"}

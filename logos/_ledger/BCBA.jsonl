@@ -1669,3 +1669,6 @@
 {"symbol":"IGPT.CI","exchange":"BCBA","status":"nologo","logoid":null}
 {"symbol":"MRSHD","exchange":"BCBA","status":"ok","logoid":"marsh-and-mclennan"}
 {"symbol":"DBA.CI","exchange":"BCBA","status":"nologo","logoid":null}
+{"symbol":"KGCD","exchange":"BCBA","status":"ok","logoid":"kinross-gold"}
+{"symbol":"NUED","exchange":"BCBA","status":"ok","logoid":"nucor"}
+{"symbol":"URBNC","exchange":"BCBA","status":"ok","logoid":"urban-outfitters"}

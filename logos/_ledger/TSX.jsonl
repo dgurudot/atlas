@@ -3083,3 +3083,15 @@
 {"symbol":"TCB","exchange":"TSX","status":"ok","logoid":"td-active-gbl"}
 {"symbol":"TGB","exchange":"TSX","status":"ok","logoid":"td-active-gbl"}
 {"symbol":"MGLO","exchange":"TSX","status":"ok","logoid":"manulife"}
+{"symbol":"BOTZ","exchange":"TSX","status":"ok","logoid":"global-x"}
+{"symbol":"BOTZ.U","exchange":"TSX","status":"ok","logoid":"global-x"}
+{"symbol":"DJBL","exchange":"TSX","status":"ok","logoid":"desjardins-1-5-yr-laddered"}
+{"symbol":"DJCN","exchange":"TSX","status":"ok","logoid":"desjardins-1-5-yr-laddered"}
+{"symbol":"COPX","exchange":"TSX","status":"ok","logoid":"global-x"}
+{"symbol":"DJEQ","exchange":"TSX","status":"ok","logoid":"desjardins-1-5-yr-laddered"}
+{"symbol":"DJGR","exchange":"TSX","status":"ok","logoid":"desjardins-1-5-yr-laddered"}
+{"symbol":"LITX","exchange":"TSX","status":"ok","logoid":"global-x"}
+{"symbol":"DUHY","exchange":"TSX","status":"ok","logoid":"desjardins-1-5-yr-laddered"}
+{"symbol":"URA","exchange":"TSX","status":"ok","logoid":"global-x"}
+{"symbol":"VEM","exchange":"TSX","status":"ok","logoid":"vanguard"}
+{"symbol":"NAU","exchange":"TSX","status":"ok","logoid":"nevgold"}

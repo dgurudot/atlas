@@ -944,3 +944,6 @@
 {"symbol":"HASKO_B","exchange":"OMXSTO","status":"nologo","logoid":null}
 {"symbol":"CAPTO","exchange":"OMXSTO","status":"ok","logoid":"capital-tankers"}
 {"symbol":"ORX_BTA","exchange":"OMXSTO","status":"nologo","logoid":null}
+{"symbol":"XSPRAY_BTA","exchange":"OMXSTO","status":"nologo","logoid":null}
+{"symbol":"SKFVER_B","exchange":"OMXSTO","status":"nologo","logoid":null}
+{"symbol":"SKFVER_A","exchange":"OMXSTO","status":"nologo","logoid":null}

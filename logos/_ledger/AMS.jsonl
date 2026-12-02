@@ -1791,3 +1791,5 @@
 {"symbol":"INFUA","exchange":"AMS","status":"nologo","logoid":null}
 {"symbol":"UIGBH","exchange":"AMS","status":"ok","logoid":"uti-asset-management"}
 {"symbol":"UHED","exchange":"AMS","status":"ok","logoid":"ishares"}
+{"symbol":"IWRL","exchange":"AMS","status":"nologo","logoid":null}
+{"symbol":"CEML","exchange":"AMS","status":"ok","logoid":"ishares"}

@@ -1016,3 +1016,4 @@
 {"symbol":"VLT_C","exchange":"GPW","status":"ok","logoid":"voolt"}
 {"symbol":"WAS_C","exchange":"GPW","status":"ok","logoid":"wasko"}
 {"symbol":"ACT_C","exchange":"GPW","status":"ok","logoid":"action"}
+{"symbol":"SPR_C","exchange":"GPW","status":"ok","logoid":"spyrosoft-sa"}

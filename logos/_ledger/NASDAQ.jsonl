@@ -5850,3 +5850,8 @@
 {"symbol":"HTOEU","exchange":"NASDAQ","status":"nologo","logoid":null}
 {"symbol":"HTOEU","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"POWB","exchange":"NASDAQ","status":"ok","logoid":"solarbank"}
+{"symbol":"CGII","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"FII","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"NLST","exchange":"NASDAQ","status":"ok","logoid":"netlist"}
+{"symbol":"FII","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"CGII","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}

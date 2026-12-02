@@ -23808,3 +23808,12 @@
 {"symbol":"SMMTSTOCK","exchange":"crypto","status":"nologo","logoid":null}
 {"symbol":"ICEBERG","exchange":"crypto","status":"nologo","logoid":null}
 {"symbol":"ANTS","exchange":"crypto","status":"ok","logoid":"crypto/XTVCANTSC"}
+{"symbol":"SAMSUNGE","exchange":"crypto","status":"ok","logoid":"samsung"}
+{"symbol":"SNDQ","exchange":"crypto","status":"ok","logoid":"tradr-tsla-bear-daily-etf"}
+{"symbol":"FOXCONNSTOCK","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"SMMT","exchange":"crypto","status":"ok","logoid":"summit-therapeutics"}
+{"symbol":"XYZ-WULF","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"NAIWA","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"JEMSTOCK","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"SOXS_DELISTED","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"MEME2","exchange":"crypto","status":"ok","logoid":"crypto/XTVCMEME2"}

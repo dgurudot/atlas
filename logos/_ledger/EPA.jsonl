@@ -4106,3 +4106,5 @@
 {"symbol":"ECMA","exchange":"EPA","status":"ok","logoid":"invesco"}
 {"symbol":"FACE","exchange":"EPA","status":"ok","logoid":"fidelity-advantage"}
 {"symbol":"NVYB","exchange":"EPA","status":"ok","logoid":"graniteshares"}
+{"symbol":"GDRT","exchange":"EPA","status":"ok","logoid":"wisdomtree"}
+{"symbol":"WGDR","exchange":"EPA","status":"ok","logoid":"wisdomtree"}

@@ -2865,3 +2865,16 @@
 {"symbol":"VGNT/N","exchange":"BMV","status":"ok","logoid":"versigent-plc"}
 {"symbol":"NUTX","exchange":"BMV","status":"ok","logoid":"nutex-health"}
 {"symbol":"XWTS/N","exchange":"BMV","status":"ok","logoid":"dws"}
+{"symbol":"FGAP/26","exchange":"BMV","status":"nologo","logoid":null}
+{"symbol":"EMMUSC/N","exchange":"BMV","status":"ok","logoid":"ubs-group"}
+{"symbol":"AGS/N","exchange":"BMV","status":"ok","logoid":"ageas"}
+{"symbol":"AIZ","exchange":"BMV","status":"ok","logoid":"assurant"}
+{"symbol":"IAEA/N","exchange":"BMV","status":"ok","logoid":"ishares"}
+{"symbol":"RSPF","exchange":"BMV","status":"ok","logoid":"invesco"}
+{"symbol":"TPL","exchange":"BMV","status":"ok","logoid":"texas-pacific-land-corporation"}
+{"symbol":"LSCC","exchange":"BMV","status":"ok","logoid":"lattice-semiconductor"}
+{"symbol":"SREN/N","exchange":"BMV","status":"ok","logoid":"swiss-re-n"}
+{"symbol":"GIVN/N","exchange":"BMV","status":"ok","logoid":"givaudan-n"}
+{"symbol":"PRM","exchange":"BMV","status":"ok","logoid":"perimeter-solutions"}
+{"symbol":"TXR/N","exchange":"BMV","status":"ok","logoid":"torex-gold-resources"}
+{"symbol":"WRB","exchange":"BMV","status":"ok","logoid":"berkley-w-r-corp"}

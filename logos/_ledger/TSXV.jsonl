@@ -1503,3 +1503,5 @@
 {"symbol":"WATT","exchange":"TSXV","status":"ok","logoid":"grosvenor-cpc-i"}
 {"symbol":"CNST.P","exchange":"TSXV","status":"ok","logoid":"constellation-capital"}
 {"symbol":"CCPC.P","exchange":"TSXV","status":"nologo","logoid":null}
+{"symbol":"AVTC","exchange":"TSXV","status":"ok","logoid":"westaim-the"}
+{"symbol":"NFTR","exchange":"TSXV","status":"nologo","logoid":null}

@@ -5855,3 +5855,16 @@
 {"symbol":"NLST","exchange":"NASDAQ","status":"ok","logoid":"netlist"}
 {"symbol":"FII","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"CGII","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"AGII","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"ELRY","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"AGXI","exchange":"NASDAQ","status":"ok","logoid":"athena-technology-acquisition-ii"}
+{"symbol":"NDII","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"RACV","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"SUPA","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"XPU","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"ELRY","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"AGII","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"NDII","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"RACV","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"SUPA","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"XPU","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}

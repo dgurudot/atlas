@@ -1081,3 +1081,6 @@
 {"symbol":"RESF","exchange":"TASE","status":"ok","logoid":"reshef-technologies-ltd"}
 {"symbol":"TCH.F187","exchange":"TASE","status":"nologo","logoid":null}
 {"symbol":"KSM.F242","exchange":"TASE","status":"nologo","logoid":null}
+{"symbol":"IN.FF18","exchange":"TASE","status":"ok","logoid":"invesco"}
+{"symbol":"PPBT-L","exchange":"TASE","status":"ok","logoid":"purple-biotech"}
+{"symbol":"IN.FF19","exchange":"TASE","status":"ok","logoid":"invesco"}

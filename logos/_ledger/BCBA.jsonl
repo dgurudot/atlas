@@ -1672,3 +1672,4 @@
 {"symbol":"KGCD","exchange":"BCBA","status":"ok","logoid":"kinross-gold"}
 {"symbol":"NUED","exchange":"BCBA","status":"ok","logoid":"nucor"}
 {"symbol":"URBNC","exchange":"BCBA","status":"ok","logoid":"urban-outfitters"}
+{"symbol":"REMXD","exchange":"BCBA","status":"nologo","logoid":null}

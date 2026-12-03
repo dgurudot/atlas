@@ -3095,3 +3095,7 @@
 {"symbol":"URA","exchange":"TSX","status":"ok","logoid":"global-x"}
 {"symbol":"VEM","exchange":"TSX","status":"ok","logoid":"vanguard"}
 {"symbol":"NAU","exchange":"TSX","status":"ok","logoid":"nevgold"}
+{"symbol":"EBHI","exchange":"TSX","status":"ok","logoid":"ninepoint-alternative"}
+{"symbol":"EQHI","exchange":"TSX","status":"ok","logoid":"ninepoint-alternative"}
+{"symbol":"EUHI","exchange":"TSX","status":"ok","logoid":"ninepoint-alternative"}
+{"symbol":"EPHI","exchange":"TSX","status":"ok","logoid":"ninepoint-alternative"}

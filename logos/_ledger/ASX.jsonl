@@ -2334,3 +2334,7 @@
 {"symbol":"ORT","exchange":"ASX","status":"ok","logoid":"vrx-silica-limited"}
 {"symbol":"PIL","exchange":"ASX","status":"ok","logoid":"peppermint-innovation-limited"}
 {"symbol":"RGS","exchange":"ASX","status":"nologo","logoid":null}
+{"symbol":"AXM","exchange":"ASX","status":"ok","logoid":"impact-minerals-limited"}
+{"symbol":"GLM","exchange":"ASX","status":"ok","logoid":"koonenberry-gold-limited"}
+{"symbol":"BHI","exchange":"ASX","status":"ok","logoid":"aeeris-ltd"}
+{"symbol":"BYD","exchange":"ASX","status":"ok","logoid":"high-tech-metals-ltd"}

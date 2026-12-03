@@ -5666,3 +5666,10 @@
 {"symbol":"AZBW","exchange":"XETR","status":"nologo","logoid":null}
 {"symbol":"AZIB","exchange":"XETR","status":"nologo","logoid":null}
 {"symbol":"ESA7","exchange":"XETR","status":"ok","logoid":"paribas"}
+{"symbol":"ACIE","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"ACIM","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"EAGG","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"JOGM","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"JOGX","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"GDRT","exchange":"XETR","status":"ok","logoid":"wisdomtree"}
+{"symbol":"WDRG","exchange":"XETR","status":"ok","logoid":"wisdomtree"}

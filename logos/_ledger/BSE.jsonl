@@ -5419,3 +5419,7 @@
 {"symbol":"OML_RE","exchange":"BSE","status":"nologo","logoid":null}
 {"symbol":"VELLORA_RE","exchange":"BSE","status":"nologo","logoid":null}
 {"symbol":"COFI","exchange":"BSE","status":"ok","logoid":"gsb-finance-ltd"}
+{"symbol":"FOODLINK","exchange":"BSE","status":"nologo","logoid":null}
+{"symbol":"RAIDEEPIND","exchange":"BSE","status":"nologo","logoid":null}
+{"symbol":"CISTRO","exchange":"BSE","status":"ok","logoid":"cistro-telelink-ltd"}
+{"symbol":"COSENER","exchange":"BSE","status":"ok","logoid":"shashank-traders-limited"}

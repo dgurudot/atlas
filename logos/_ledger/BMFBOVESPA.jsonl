@@ -2709,3 +2709,5 @@
 {"symbol":"CENU11","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
 {"symbol":"SCCO34","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
 {"symbol":"BSOC39","exchange":"BMFBOVESPA","status":"ok","logoid":"global-x"}
+{"symbol":"KFEN11","exchange":"BMFBOVESPA","status":"ok","logoid":"fii-kfen-ci"}
+{"symbol":"RZNE11","exchange":"BMFBOVESPA","status":"ok","logoid":"fii-plural-lci-er"}

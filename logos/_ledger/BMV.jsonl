@@ -2878,3 +2878,8 @@
 {"symbol":"PRM","exchange":"BMV","status":"ok","logoid":"perimeter-solutions"}
 {"symbol":"TXR/N","exchange":"BMV","status":"ok","logoid":"torex-gold-resources"}
 {"symbol":"WRB","exchange":"BMV","status":"ok","logoid":"berkley-w-r-corp"}
+{"symbol":"ASRNL/N","exchange":"BMV","status":"ok","logoid":"asr-nederland"}
+{"symbol":"IDL/N","exchange":"BMV","status":"ok","logoid":"id-logistics-group"}
+{"symbol":"FAGR/N","exchange":"BMV","status":"ok","logoid":"fagron"}
+{"symbol":"DRAM/N","exchange":"BMV","status":"ok","logoid":"hanetf-icav-airline-hotel-cruise"}
+{"symbol":"LOTB/N","exchange":"BMV","status":"ok","logoid":"lotus-bakeries"}

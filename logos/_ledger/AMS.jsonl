@@ -1793,3 +1793,5 @@
 {"symbol":"UHED","exchange":"AMS","status":"ok","logoid":"ishares"}
 {"symbol":"IWRL","exchange":"AMS","status":"nologo","logoid":null}
 {"symbol":"CEML","exchange":"AMS","status":"ok","logoid":"ishares"}
+{"symbol":"VEHY","exchange":"AMS","status":"ok","logoid":"vanguard"}
+{"symbol":"IWLR","exchange":"AMS","status":"ok","logoid":"ishares"}

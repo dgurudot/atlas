@@ -2903,3 +2903,5 @@
 {"symbol":"QSPC","exchange":"NYSE","status":"failed","logoid":null,"source":"polygon"}
 {"symbol":"QSPC","exchange":"NYSE","status":"ok","logoid":"maywood-acquisition"}
 {"symbol":"NG","exchange":"NYSE","status":"ok","logoid":"natural-gas"}
+{"symbol":"NTH","exchange":"NYSE","status":"nologo","logoid":null}
+{"symbol":"NTH","exchange":"NYSE","status":"nologo","logoid":null,"source":"polygon"}

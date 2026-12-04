@@ -5673,3 +5673,11 @@
 {"symbol":"JOGX","exchange":"XETR","status":"nologo","logoid":null}
 {"symbol":"GDRT","exchange":"XETR","status":"ok","logoid":"wisdomtree"}
 {"symbol":"WDRG","exchange":"XETR","status":"ok","logoid":"wisdomtree"}
+{"symbol":"VEAI","exchange":"XETR","status":"ok","logoid":"vanguard"}
+{"symbol":"VEAY","exchange":"XETR","status":"ok","logoid":"vanguard"}
+{"symbol":"MWAC","exchange":"XETR","status":"ok","logoid":"amundi"}
+{"symbol":"W56A","exchange":"XETR","status":"ok","logoid":"paribas"}
+{"symbol":"EUBG","exchange":"XETR","status":"ok","logoid":"eurohold"}
+{"symbol":"UADV","exchange":"XETR","status":"ok","logoid":"alliancebernstein-holding"}
+{"symbol":"WLEM","exchange":"XETR","status":"ok","logoid":"amundi"}
+{"symbol":"W56B","exchange":"XETR","status":"ok","logoid":"paribas"}

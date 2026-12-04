@@ -1563,3 +1563,4 @@
 {"symbol":"POPM","exchange":"VIE","status":"ok","logoid":"pop-mart-intl-grp-ltd"}
 {"symbol":"TEIN","exchange":"VIE","status":"ok","logoid":"techtronic-ind"}
 {"symbol":"WX8","exchange":"VIE","status":"ok","logoid":"wuxi-apptec"}
+{"symbol":"ADK2","exchange":"VIE","status":"nologo","logoid":null}

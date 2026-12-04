@@ -4109,3 +4109,10 @@
 {"symbol":"GDRT","exchange":"EPA","status":"ok","logoid":"wisdomtree"}
 {"symbol":"WGDR","exchange":"EPA","status":"ok","logoid":"wisdomtree"}
 {"symbol":"BFRD","exchange":"EPA","status":"ok","logoid":"paribas"}
+{"symbol":"JOGX","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"VEHI-ETFP","exchange":"EPA","status":"ok","logoid":"vanguard"}
+{"symbol":"VEHY-ETFP","exchange":"EPA","status":"ok","logoid":"vanguard"}
+{"symbol":"YASS2","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"LAES","exchange":"EPA","status":"ok","logoid":"sealsq"}
+{"symbol":"YABA2","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"SANT","exchange":"EPA","status":"ok","logoid":"leverage-shares"}

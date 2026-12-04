@@ -2883,3 +2883,8 @@
 {"symbol":"FAGR/N","exchange":"BMV","status":"ok","logoid":"fagron"}
 {"symbol":"DRAM/N","exchange":"BMV","status":"ok","logoid":"hanetf-icav-airline-hotel-cruise"}
 {"symbol":"LOTB/N","exchange":"BMV","status":"ok","logoid":"lotus-bakeries"}
+{"symbol":"VSMU/N","exchange":"BMV","status":"ok","logoid":"vanguard"}
+{"symbol":"VALU/N","exchange":"BMV","status":"ok","logoid":"vanguard"}
+{"symbol":"VXUA/N","exchange":"BMV","status":"ok","logoid":"vanguard"}
+{"symbol":"WST","exchange":"BMV","status":"ok","logoid":"west-pharmaceutical-services"}
+{"symbol":"DPLM/N","exchange":"BMV","status":"ok","logoid":"diploma-plc-ord-5p"}

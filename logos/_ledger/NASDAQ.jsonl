@@ -5868,3 +5868,16 @@
 {"symbol":"RACV","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"SUPA","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
 {"symbol":"XPU","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"AGII","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"FBLLU","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"FDVS","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"NDII","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"PFDM","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"XPU","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"SUPA","exchange":"NASDAQ","status":"ok","logoid":"super-league-enterprise"}
+{"symbol":"FBLLU","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"AGII","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"FDVS","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"NDII","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"PFDM","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"XPU","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}

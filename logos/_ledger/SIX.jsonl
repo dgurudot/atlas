@@ -3179,3 +3179,5 @@
 {"symbol":"GSSBD.EUR","exchange":"SIX","status":"ok","logoid":"paribas"}
 {"symbol":"V3GS.GBP","exchange":"SIX","status":"ok","logoid":"vanguard"}
 {"symbol":"GOVI.USD","exchange":"SIX","status":"ok","logoid":"pimco"}
+{"symbol":"JOGM","exchange":"SIX","status":"nologo","logoid":null}
+{"symbol":"AFDU.USD","exchange":"SIX","status":"ok","logoid":"paribas"}

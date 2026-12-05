@@ -2888,3 +2888,6 @@
 {"symbol":"VXUA/N","exchange":"BMV","status":"ok","logoid":"vanguard"}
 {"symbol":"WST","exchange":"BMV","status":"ok","logoid":"west-pharmaceutical-services"}
 {"symbol":"DPLM/N","exchange":"BMV","status":"ok","logoid":"diploma-plc-ord-5p"}
+{"symbol":"MIRM","exchange":"BMV","status":"ok","logoid":"mirum-pharmaceuticals"}
+{"symbol":"CHKP/N","exchange":"BMV","status":"ok","logoid":"check-point-software-technologies"}
+{"symbol":"SPIE/N","exchange":"BMV","status":"ok","logoid":"spie"}

@@ -4116,3 +4116,4 @@
 {"symbol":"LAES","exchange":"EPA","status":"ok","logoid":"sealsq"}
 {"symbol":"YABA2","exchange":"EPA","status":"nologo","logoid":null}
 {"symbol":"SANT","exchange":"EPA","status":"ok","logoid":"leverage-shares"}
+{"symbol":"UGOV","exchange":"EPA","status":"ok","logoid":"jupiter-fund-management"}

@@ -3181,3 +3181,6 @@
 {"symbol":"GOVI.USD","exchange":"SIX","status":"ok","logoid":"pimco"}
 {"symbol":"JOGM","exchange":"SIX","status":"nologo","logoid":null}
 {"symbol":"AFDU.USD","exchange":"SIX","status":"ok","logoid":"paribas"}
+{"symbol":"JOGX","exchange":"SIX","status":"nologo","logoid":null}
+{"symbol":"CBTC.JPY","exchange":"SIX","status":"ok","logoid":"21shares"}
+{"symbol":"JUKU.USD","exchange":"SIX","status":"ok","logoid":"jpmorgan"}

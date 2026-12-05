@@ -1084,3 +1084,4 @@
 {"symbol":"IN.FF18","exchange":"TASE","status":"ok","logoid":"invesco"}
 {"symbol":"PPBT-L","exchange":"TASE","status":"ok","logoid":"purple-biotech"}
 {"symbol":"IN.FF19","exchange":"TASE","status":"ok","logoid":"invesco"}
+{"symbol":"HLND","exchange":"TASE","status":"nologo","logoid":null}

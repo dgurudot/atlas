@@ -5881,3 +5881,6 @@
 {"symbol":"NDII","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"PFDM","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"XPU","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"AGII","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"FDVS","exchange":"NASDAQ","status":"ok","logoid":"cch-ltd"}
+{"symbol":"AGII","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}

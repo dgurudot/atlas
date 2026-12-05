@@ -2163,3 +2163,15 @@
 {"symbol":"SAMU","exchange":"CBOE","status":"failed","logoid":null,"source":"polygon"}
 {"symbol":"SKHH","exchange":"CBOE","status":"failed","logoid":null,"source":"polygon"}
 {"symbol":"VLOX","exchange":"CBOE","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"FCEX","exchange":"CBOE","status":"nologo","logoid":null}
+{"symbol":"DDRX","exchange":"CBOE","status":"nologo","logoid":null}
+{"symbol":"MEMT","exchange":"CBOE","status":"nologo","logoid":null}
+{"symbol":"CPMN","exchange":"CBOE","status":"ok","logoid":"wisdomtree"}
+{"symbol":"HYUG","exchange":"CBOE","status":"ok","logoid":"leverage-shares"}
+{"symbol":"SKHH","exchange":"CBOE","status":"ok","logoid":"leverage-shares"}
+{"symbol":"SAMU","exchange":"CBOE","status":"ok","logoid":"leverage-shares"}
+{"symbol":"VLOX","exchange":"CBOE","status":"nologo","logoid":null}
+{"symbol":"FCEX","exchange":"CBOE","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"DDRX","exchange":"CBOE","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"MEMT","exchange":"CBOE","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"VLOX","exchange":"CBOE","status":"failed","logoid":null,"source":"polygon"}

@@ -3494,3 +3494,5 @@
 {"symbol":"AECO","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"GSXF","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"GSVF","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"GSVF","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"GSVF","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}

@@ -2175,3 +2175,7 @@
 {"symbol":"DDRX","exchange":"CBOE","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"MEMT","exchange":"CBOE","status":"failed","logoid":null,"source":"polygon"}
 {"symbol":"VLOX","exchange":"CBOE","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"VLOX","exchange":"CBOE","status":"nologo","logoid":null}
+{"symbol":"MEMT","exchange":"CBOE","status":"nologo","logoid":null}
+{"symbol":"VLOX","exchange":"CBOE","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"MEMT","exchange":"CBOE","status":"nologo","logoid":null,"source":"polygon"}

@@ -23853,3 +23853,12 @@
 {"symbol":"REZULTZ04","exchange":"crypto","status":"nologo","logoid":null}
 {"symbol":"XYZ-APP","exchange":"crypto","status":"nologo","logoid":null}
 {"symbol":"TOKENMB27","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"RKSPI","exchange":"crypto","status":"failed","logoid":null,"source":"coingecko"}
+{"symbol":"REROC","exchange":"crypto","status":"failed","logoid":null,"source":"coingecko"}
+{"symbol":"RHONA","exchange":"crypto","status":"failed","logoid":null,"source":"coingecko"}
+{"symbol":"RERIC","exchange":"crypto","status":"failed","logoid":null,"source":"coingecko"}
+{"symbol":"POIS","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}
+{"symbol":"CLAUS","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}
+{"symbol":"LIQUIDV","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}
+{"symbol":"EACCAT","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}
+{"symbol":"XIIID","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}

@@ -124,3 +124,6 @@
 {"symbol":"KDEF","exchange":"ADX","status":"ok","logoid":"exchange-listed-funds-trust-plus-korea-defense-industry-index-etf"}
 {"symbol":"FIDELITYUNITEDRI26","exchange":"ADX","status":"nologo","logoid":null}
 {"symbol":"GQGU","exchange":"ADX","status":"ok","logoid":"gqg-partners-inc"}
+{"symbol":"ROBOTS","exchange":"ADX","status":"nologo","logoid":null}
+{"symbol":"GBTC","exchange":"ADX","status":"ok","logoid":"grayscale"}
+{"symbol":"ETHE","exchange":"ADX","status":"ok","logoid":"grayscale"}

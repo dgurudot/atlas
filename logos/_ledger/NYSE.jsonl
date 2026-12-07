@@ -2905,3 +2905,5 @@
 {"symbol":"NG","exchange":"NYSE","status":"ok","logoid":"natural-gas"}
 {"symbol":"NTH","exchange":"NYSE","status":"nologo","logoid":null}
 {"symbol":"NTH","exchange":"NYSE","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"SMDS","exchange":"NYSE","status":"nologo","logoid":null}
+{"symbol":"SMDS","exchange":"NYSE","status":"nologo","logoid":null,"source":"polygon"}

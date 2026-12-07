@@ -717,3 +717,5 @@
 {"symbol":"NIF","exchange":"SGX","status":"nologo","logoid":null}
 {"symbol":"NIU","exchange":"SGX","status":"nologo","logoid":null}
 {"symbol":"RVS","exchange":"SGX","status":"ok","logoid":"homestolife-ltd"}
+{"symbol":"SMC","exchange":"SGX","status":"nologo","logoid":null}
+{"symbol":"RBZ","exchange":"SGX","status":"nologo","logoid":null}

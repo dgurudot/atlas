@@ -2339,3 +2339,6 @@
 {"symbol":"BHI","exchange":"ASX","status":"ok","logoid":"aeeris-ltd"}
 {"symbol":"BYD","exchange":"ASX","status":"ok","logoid":"high-tech-metals-ltd"}
 {"symbol":"PCP","exchange":"ASX","status":"ok","logoid":"powerhouse-ventures-limited"}
+{"symbol":"MGWN","exchange":"ASX","status":"nologo","logoid":null}
+{"symbol":"MNO","exchange":"ASX","status":"ok","logoid":"accelerate-resources-limited"}
+{"symbol":"SSLPA","exchange":"ASX","status":"ok","logoid":"sietel-limited"}

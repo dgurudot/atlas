@@ -3667,3 +3667,4 @@
 {"symbol":"IRBIT","exchange":"NSE","status":"ok","logoid":"irb-infrastructure-trust"}
 {"symbol":"FOODLINK","exchange":"NSE","status":"nologo","logoid":null}
 {"symbol":"AIRPRO","exchange":"NSE","status":"nologo","logoid":null}
+{"symbol":"RAJCC","exchange":"NSE","status":"ok","logoid":"raj-oil-mills-ltd"}

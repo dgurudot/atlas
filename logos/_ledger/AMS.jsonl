@@ -1795,3 +1795,4 @@
 {"symbol":"CEML","exchange":"AMS","status":"ok","logoid":"ishares"}
 {"symbol":"VEHY","exchange":"AMS","status":"ok","logoid":"vanguard"}
 {"symbol":"IWLR","exchange":"AMS","status":"ok","logoid":"ishares"}
+{"symbol":"WXTC","exchange":"AMS","status":"nologo","logoid":null}

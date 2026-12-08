@@ -3668,3 +3668,7 @@
 {"symbol":"FOODLINK","exchange":"NSE","status":"nologo","logoid":null}
 {"symbol":"AIRPRO","exchange":"NSE","status":"nologo","logoid":null}
 {"symbol":"RAJCC","exchange":"NSE","status":"ok","logoid":"raj-oil-mills-ltd"}
+{"symbol":"AJPACK","exchange":"NSE","status":"nologo","logoid":null}
+{"symbol":"IVZBSEBK10","exchange":"NSE","status":"ok","logoid":"invesco"}
+{"symbol":"BAJAJNIV","exchange":"NSE","status":"ok","logoid":"maharashtra-scoot"}
+{"symbol":"MATANGI","exchange":"NSE","status":"nologo","logoid":null}

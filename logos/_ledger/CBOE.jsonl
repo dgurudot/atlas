@@ -2182,3 +2182,6 @@
 {"symbol":"HFA","exchange":"CBOE","status":"nologo","logoid":null}
 {"symbol":"SCSV","exchange":"CBOE","status":"ok","logoid":"sterling-capital"}
 {"symbol":"HFA","exchange":"CBOE","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"SCVA","exchange":"CBOE","status":"ok","logoid":"sterling-capital"}
+{"symbol":"SCNC","exchange":"CBOE","status":"ok","logoid":"sterling-capital"}
+{"symbol":"SCFL","exchange":"CBOE","status":"ok","logoid":"sterling-capital"}

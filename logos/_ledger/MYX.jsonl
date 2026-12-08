@@ -1180,3 +1180,4 @@
 {"symbol":"DCIHKMY","exchange":"MYX","status":"nologo","logoid":null}
 {"symbol":"CAMADIV","exchange":"MYX","status":"ok","logoid":"china-asset-mgt-co"}
 {"symbol":"CSOPPNT","exchange":"MYX","status":"ok","logoid":"csop-asset"}
+{"symbol":"CAMBIOT","exchange":"MYX","status":"ok","logoid":"china-asset-mgt-co"}

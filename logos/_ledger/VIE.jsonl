@@ -1564,3 +1564,4 @@
 {"symbol":"TEIN","exchange":"VIE","status":"ok","logoid":"techtronic-ind"}
 {"symbol":"WX8","exchange":"VIE","status":"ok","logoid":"wuxi-apptec"}
 {"symbol":"ADK2","exchange":"VIE","status":"nologo","logoid":null}
+{"symbol":"UL","exchange":"VIE","status":"ok","logoid":"unibail-rodamco-westfield"}

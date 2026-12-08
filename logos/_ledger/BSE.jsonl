@@ -5425,3 +5425,6 @@
 {"symbol":"COSENER","exchange":"BSE","status":"ok","logoid":"shashank-traders-limited"}
 {"symbol":"ABCAP","exchange":"BSE","status":"ok","logoid":"ph-capital-ltd"}
 {"symbol":"RAJCC","exchange":"BSE","status":"ok","logoid":"raj-oil-mills-ltd"}
+{"symbol":"BAJAJNIV","exchange":"BSE","status":"ok","logoid":"maharashtra-scoot"}
+{"symbol":"MATANGI","exchange":"BSE","status":"nologo","logoid":null}
+{"symbol":"KMGMILK","exchange":"BSE","status":"ok","logoid":"kmg-milk-food-ltd"}

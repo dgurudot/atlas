@@ -1017,3 +1017,4 @@
 {"symbol":"WAS_C","exchange":"GPW","status":"ok","logoid":"wasko"}
 {"symbol":"ACT_C","exchange":"GPW","status":"ok","logoid":"action"}
 {"symbol":"SPR_C","exchange":"GPW","status":"ok","logoid":"spyrosoft-sa"}
+{"symbol":"PHX","exchange":"GPW","status":"nologo","logoid":null}

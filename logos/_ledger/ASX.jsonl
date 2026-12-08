@@ -2342,3 +2342,6 @@
 {"symbol":"MGWN","exchange":"ASX","status":"nologo","logoid":null}
 {"symbol":"MNO","exchange":"ASX","status":"ok","logoid":"accelerate-resources-limited"}
 {"symbol":"SSLPA","exchange":"ASX","status":"ok","logoid":"sietel-limited"}
+{"symbol":"MBIH","exchange":"ASX","status":"nologo","logoid":null}
+{"symbol":"HN8","exchange":"ASX","status":"ok","logoid":"recharge-metals-limited"}
+{"symbol":"MCHE","exchange":"ASX","status":"ok","logoid":"cgunmf-etf-units"}

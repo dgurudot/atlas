@@ -627,3 +627,5 @@
 {"symbol":"CFIMCRIX_E0","exchange":"BCS","status":"ok","logoid":"ameris-capital"}
 {"symbol":"NUAM1","exchange":"BCS","status":"ok","logoid":"hbr-sa-bursatil-regional-sa"}
 {"symbol":"CFITDPX1_E1","exchange":"BCS","status":"ok","logoid":"toesca-sa-adm-general-de-fondos-rentas-inmobiliarias-pt-fi"}
+{"symbol":"CFIFTMPP_E","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFIALTEA_E0","exchange":"BCS","status":"ok","logoid":"ameris-capital-adm-gen-de-fdos-sa-ameris-nm-guardian-iii-fi-r-usd"}

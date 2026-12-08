@@ -2713,3 +2713,8 @@
 {"symbol":"RZNE11","exchange":"BMFBOVESPA","status":"ok","logoid":"fii-plural-lci-er"}
 {"symbol":"VCTH11","exchange":"BMFBOVESPA","status":"ok","logoid":"vera-cruz-three-fundo-de-investimento-imobiliario"}
 {"symbol":"SMIN39","exchange":"BMFBOVESPA","status":"ok","logoid":"ishares"}
+{"symbol":"BINR11","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
+{"symbol":"DOVL11","exchange":"BMFBOVESPA","status":"ok","logoid":"dovel-fundo-de-investimento-imobiliario-responsabilidade-limitada"}
+{"symbol":"FTCE11","exchange":"BMFBOVESPA","status":"ok","logoid":"brl-trust"}
+{"symbol":"T1XT34","exchange":"BMFBOVESPA","status":"ok","logoid":"textron"}
+{"symbol":"OBAL11","exchange":"BMFBOVESPA","status":"ok","logoid":"fii-egdb-ci"}

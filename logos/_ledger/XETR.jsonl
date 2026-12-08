@@ -5681,3 +5681,10 @@
 {"symbol":"UADV","exchange":"XETR","status":"ok","logoid":"alliancebernstein-holding"}
 {"symbol":"WLEM","exchange":"XETR","status":"ok","logoid":"amundi"}
 {"symbol":"W56B","exchange":"XETR","status":"ok","logoid":"paribas"}
+{"symbol":"AURA","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"BPPE","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"WXTC","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"FGZV","exchange":"XETR","status":"ok","logoid":"ubs-group"}
+{"symbol":"FGZU","exchange":"XETR","status":"ok","logoid":"ubs-group"}
+{"symbol":"FGZX","exchange":"XETR","status":"ok","logoid":"ubs-group"}
+{"symbol":"FGZW","exchange":"XETR","status":"ok","logoid":"ubs-group"}

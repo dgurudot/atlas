@@ -3184,3 +3184,6 @@
 {"symbol":"JOGX","exchange":"SIX","status":"nologo","logoid":null}
 {"symbol":"CBTC.JPY","exchange":"SIX","status":"ok","logoid":"21shares"}
 {"symbol":"JUKU.USD","exchange":"SIX","status":"ok","logoid":"jpmorgan"}
+{"symbol":"EIBB.EUR","exchange":"SIX","status":"ok","logoid":"invesco"}
+{"symbol":"DOCN","exchange":"SIX","status":"ok","logoid":"digitalocean"}
+{"symbol":"VEHY","exchange":"SIX","status":"ok","logoid":"vanguard"}

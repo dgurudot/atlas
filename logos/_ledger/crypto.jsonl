@@ -23889,3 +23889,14 @@
 {"symbol":"RKSPI","exchange":"crypto","status":"nologo","logoid":null}
 {"symbol":"SSTOCK","exchange":"crypto","status":"nologo","logoid":null}
 {"symbol":"ZKAS","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"ANUU","exchange":"crypto","status":"ok","logoid":"leverage-shares"}
+{"symbol":"SPMO","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"NCSKDAMD2USD","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"MODSTOCK","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"LCAI","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"VXUS","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"BSTOCK","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"AVUV","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"UBTECH","exchange":"crypto","status":"ok","logoid":"ubtech-robotics-ltd"}
+{"symbol":"ILUVATAR","exchange":"crypto","status":"ok","logoid":"shanghai-iluvatar-corex-semiconductor-co-ltd-class-h"}
+{"symbol":"BIREN","exchange":"crypto","status":"ok","logoid":"shanghai-biren-technology-co-ltd-class-h"}

@@ -5885,3 +5885,6 @@
 {"symbol":"FDVS","exchange":"NASDAQ","status":"ok","logoid":"cch-ltd"}
 {"symbol":"AGII","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"TSGB","exchange":"NASDAQ","status":"ok","logoid":"treasure-global"}
+{"symbol":"OMSW","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"ZYMX","exchange":"NASDAQ","status":"ok","logoid":"jbdi-limited"}
+{"symbol":"OMSW","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}

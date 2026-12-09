@@ -4118,3 +4118,5 @@
 {"symbol":"SANT","exchange":"EPA","status":"ok","logoid":"leverage-shares"}
 {"symbol":"UGOV","exchange":"EPA","status":"ok","logoid":"jupiter-fund-management"}
 {"symbol":"JOGM","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"WTPM","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"MWAC","exchange":"EPA","status":"ok","logoid":"amundi"}

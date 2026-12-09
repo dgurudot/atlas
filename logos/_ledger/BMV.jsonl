@@ -2895,3 +2895,5 @@
 {"symbol":"HEFA","exchange":"BMV","status":"ok","logoid":"ishares"}
 {"symbol":"QVML","exchange":"BMV","status":"ok","logoid":"invesco"}
 {"symbol":"CNP","exchange":"BMV","status":"ok","logoid":"centerpoint-energy"}
+{"symbol":"IYJ","exchange":"BMV","status":"ok","logoid":"ishares"}
+{"symbol":"CABA","exchange":"BMV","status":"ok","logoid":"cabaletta-bio"}

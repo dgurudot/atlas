@@ -5888,3 +5888,14 @@
 {"symbol":"OMSW","exchange":"NASDAQ","status":"nologo","logoid":null}
 {"symbol":"ZYMX","exchange":"NASDAQ","status":"ok","logoid":"jbdi-limited"}
 {"symbol":"OMSW","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"BHAI","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"EZAI","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"CAGQ","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"EZSX","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"TLWR","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"TRLN","exchange":"NASDAQ","status":"ok","logoid":"standard-biotools"}
+{"symbol":"TLWR","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"EZAI","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"CAGQ","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"EZSX","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"BHAI","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}

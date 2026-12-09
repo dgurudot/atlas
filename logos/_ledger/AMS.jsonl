@@ -1796,3 +1796,5 @@
 {"symbol":"VEHY","exchange":"AMS","status":"ok","logoid":"vanguard"}
 {"symbol":"IWLR","exchange":"AMS","status":"ok","logoid":"ishares"}
 {"symbol":"WXTC","exchange":"AMS","status":"nologo","logoid":null}
+{"symbol":"WXTS","exchange":"AMS","status":"ok","logoid":"ishares"}
+{"symbol":"WXTE","exchange":"AMS","status":"ok","logoid":"ishares"}

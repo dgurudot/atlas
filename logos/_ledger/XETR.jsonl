@@ -5688,3 +5688,6 @@
 {"symbol":"FGZU","exchange":"XETR","status":"ok","logoid":"ubs-group"}
 {"symbol":"FGZX","exchange":"XETR","status":"ok","logoid":"ubs-group"}
 {"symbol":"FGZW","exchange":"XETR","status":"ok","logoid":"ubs-group"}
+{"symbol":"WXTE","exchange":"XETR","status":"ok","logoid":"ishares"}
+{"symbol":"WXTS","exchange":"XETR","status":"ok","logoid":"ishares"}
+{"symbol":"NXM","exchange":"XETR","status":"ok","logoid":"creditshelf-ag"}

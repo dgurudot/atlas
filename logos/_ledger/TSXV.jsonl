@@ -1507,3 +1507,5 @@
 {"symbol":"NFTR","exchange":"TSXV","status":"nologo","logoid":null}
 {"symbol":"ANVL","exchange":"TSXV","status":"ok","logoid":"xplore-res"}
 {"symbol":"PTFY.H","exchange":"TSXV","status":"ok","logoid":"plantify-foods"}
+{"symbol":"FIVD.P","exchange":"TSXV","status":"nologo","logoid":null}
+{"symbol":"SOLI.P","exchange":"TSXV","status":"ok","logoid":"solid-impact-investments"}

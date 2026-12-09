@@ -2718,3 +2718,5 @@
 {"symbol":"FTCE11","exchange":"BMFBOVESPA","status":"ok","logoid":"brl-trust"}
 {"symbol":"T1XT34","exchange":"BMFBOVESPA","status":"ok","logoid":"textron"}
 {"symbol":"OBAL11","exchange":"BMFBOVESPA","status":"ok","logoid":"fii-egdb-ci"}
+{"symbol":"HYPL11","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
+{"symbol":"GATT11","exchange":"BMFBOVESPA","status":"nologo","logoid":null}

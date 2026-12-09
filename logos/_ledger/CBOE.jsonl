@@ -2185,3 +2185,6 @@
 {"symbol":"SCVA","exchange":"CBOE","status":"ok","logoid":"sterling-capital"}
 {"symbol":"SCNC","exchange":"CBOE","status":"ok","logoid":"sterling-capital"}
 {"symbol":"SCFL","exchange":"CBOE","status":"ok","logoid":"sterling-capital"}
+{"symbol":"STSY","exchange":"CBOE","status":"nologo","logoid":null}
+{"symbol":"QC","exchange":"CBOE","status":"ok","logoid":"metal/copper"}
+{"symbol":"STSY","exchange":"CBOE","status":"failed","logoid":null,"source":"polygon"}

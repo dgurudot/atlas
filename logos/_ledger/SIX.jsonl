@@ -3187,3 +3187,9 @@
 {"symbol":"EIBB.EUR","exchange":"SIX","status":"ok","logoid":"invesco"}
 {"symbol":"DOCN","exchange":"SIX","status":"ok","logoid":"digitalocean"}
 {"symbol":"VEHY","exchange":"SIX","status":"ok","logoid":"vanguard"}
+{"symbol":"LONNE","exchange":"SIX","status":"nologo","logoid":null}
+{"symbol":"ADTIC.USD","exchange":"SIX","status":"ok","logoid":"leonteq-n"}
+{"symbol":"EMEH.EUR","exchange":"SIX","status":"ok","logoid":"paribas"}
+{"symbol":"VEHI","exchange":"SIX","status":"ok","logoid":"vanguard"}
+{"symbol":"FACR","exchange":"SIX","status":"ok","logoid":"fidelity-advantage"}
+{"symbol":"GDRT.USD","exchange":"SIX","status":"ok","logoid":"wisdomtree"}

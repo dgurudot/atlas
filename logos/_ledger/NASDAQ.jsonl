@@ -5899,3 +5899,10 @@
 {"symbol":"CAGQ","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"EZSX","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
 {"symbol":"BHAI","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"BHAI","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"NACB","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"EZSX","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"CCLO","exchange":"NASDAQ","status":"ok","logoid":"carbon-collective-climate-solutions-us-equity-etf"}
+{"symbol":"NACB","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"EZSX","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"BHAI","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}

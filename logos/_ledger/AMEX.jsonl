@@ -3500,3 +3500,5 @@
 {"symbol":"GICP","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"WQLC","exchange":"AMEX","status":"nologo","logoid":null}
 {"symbol":"WQLC","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"WQLC","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"WQLC","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}

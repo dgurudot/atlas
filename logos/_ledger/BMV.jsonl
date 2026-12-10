@@ -2897,3 +2897,10 @@
 {"symbol":"CNP","exchange":"BMV","status":"ok","logoid":"centerpoint-energy"}
 {"symbol":"IYJ","exchange":"BMV","status":"ok","logoid":"ishares"}
 {"symbol":"CABA","exchange":"BMV","status":"ok","logoid":"cabaletta-bio"}
+{"symbol":"GGLL","exchange":"BMV","status":"ok","logoid":"direxion"}
+{"symbol":"HEMA/N","exchange":"BMV","status":"ok","logoid":"hsbc"}
+{"symbol":"FAN1/N","exchange":"BMV","status":"ok","logoid":"volution-plc"}
+{"symbol":"IUAG/N","exchange":"BMV","status":"ok","logoid":"ishares"}
+{"symbol":"VEGI","exchange":"BMV","status":"ok","logoid":"ishares"}
+{"symbol":"XDWS/N","exchange":"BMV","status":"ok","logoid":"dws"}
+{"symbol":"XDGXX/N","exchange":"BMV","status":"ok","logoid":"dws"}

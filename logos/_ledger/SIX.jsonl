@@ -3193,3 +3193,8 @@
 {"symbol":"VEHI","exchange":"SIX","status":"ok","logoid":"vanguard"}
 {"symbol":"FACR","exchange":"SIX","status":"ok","logoid":"fidelity-advantage"}
 {"symbol":"GDRT.USD","exchange":"SIX","status":"ok","logoid":"wisdomtree"}
+{"symbol":"JAAC","exchange":"SIX","status":"nologo","logoid":null}
+{"symbol":"BYW6","exchange":"SIX","status":"ok","logoid":"baywa-bayerische-warenvermit"}
+{"symbol":"VACH","exchange":"SIX","status":"ok","logoid":"vanguard"}
+{"symbol":"SEPE.EUR","exchange":"SIX","status":"ok","logoid":"spdr-sandp500-etf-tr"}
+{"symbol":"MSAI.USD","exchange":"SIX","status":"ok","logoid":"morgan-stanley"}

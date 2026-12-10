@@ -2188,3 +2188,4 @@
 {"symbol":"STSY","exchange":"CBOE","status":"nologo","logoid":null}
 {"symbol":"QC","exchange":"CBOE","status":"ok","logoid":"metal/copper"}
 {"symbol":"STSY","exchange":"CBOE","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"STSY","exchange":"CBOE","status":"ok","logoid":"ishares"}

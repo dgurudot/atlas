@@ -629,3 +629,6 @@
 {"symbol":"CFITDPX1_E1","exchange":"BCS","status":"ok","logoid":"toesca-sa-adm-general-de-fondos-rentas-inmobiliarias-pt-fi"}
 {"symbol":"CFIFTMPP_E","exchange":"BCS","status":"nologo","logoid":null}
 {"symbol":"CFIALTEA_E0","exchange":"BCS","status":"ok","logoid":"ameris-capital-adm-gen-de-fdos-sa-ameris-nm-guardian-iii-fi-r-usd"}
+{"symbol":"CFIAELECTA0","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CRMCL1","exchange":"BCS","status":"ok","logoid":"salesforce"}
+{"symbol":"RTXCL","exchange":"BCS","status":"ok","logoid":"raytheon"}

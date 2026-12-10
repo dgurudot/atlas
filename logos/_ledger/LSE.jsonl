@@ -16217,3 +16217,7 @@
 {"symbol":"WDRP","exchange":"LSE","status":"ok","logoid":"wisdomtree"}
 {"symbol":"USRA","exchange":"LSE","status":"ok","logoid":"alliancebernstein-holding"}
 {"symbol":"USRS","exchange":"LSE","status":"ok","logoid":"alliancebernstein-holding"}
+{"symbol":"JLCC","exchange":"LSE","status":"ok","logoid":"henderson-diversified-income"}
+{"symbol":"MWAC","exchange":"LSE","status":"ok","logoid":"amundi"}
+{"symbol":"WID2","exchange":"LSE","status":"ok","logoid":"amundi"}
+{"symbol":"0GJ1","exchange":"LSE","status":"ok","logoid":"mag-interactive-ab"}

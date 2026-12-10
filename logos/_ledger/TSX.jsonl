@@ -3121,3 +3121,5 @@
 {"symbol":"BNPR.PR.K","exchange":"TSX","status":"ok","logoid":"brookfield"}
 {"symbol":"BNPR.PR.N","exchange":"TSX","status":"ok","logoid":"brookfield"}
 {"symbol":"BNPR.PR.T","exchange":"TSX","status":"ok","logoid":"brookfield"}
+{"symbol":"COPX.U","exchange":"TSX","status":"nologo","logoid":null}
+{"symbol":"URA.U","exchange":"TSX","status":"nologo","logoid":null}

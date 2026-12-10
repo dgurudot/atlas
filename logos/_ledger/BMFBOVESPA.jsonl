@@ -2720,3 +2720,6 @@
 {"symbol":"OBAL11","exchange":"BMFBOVESPA","status":"ok","logoid":"fii-egdb-ci"}
 {"symbol":"HYPL11","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
 {"symbol":"GATT11","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
+{"symbol":"MMPD11","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
+{"symbol":"BFXH39","exchange":"BMFBOVESPA","status":"ok","logoid":"first-trust"}
+{"symbol":"LRED11","exchange":"BMFBOVESPA","status":"ok","logoid":"lcp-real-estate-development-fundo-de-investimento-imobiliario-responsabilidade-limitada"}

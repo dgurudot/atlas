@@ -5691,3 +5691,12 @@
 {"symbol":"WXTE","exchange":"XETR","status":"ok","logoid":"ishares"}
 {"symbol":"WXTS","exchange":"XETR","status":"ok","logoid":"ishares"}
 {"symbol":"NXM","exchange":"XETR","status":"ok","logoid":"creditshelf-ag"}
+{"symbol":"CTCH","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"ITAY","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"WTPM","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"VNQY","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"URTY","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"YSHD","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"YALM","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"WNUE","exchange":"XETR","status":"ok","logoid":"wisdomtree"}
+{"symbol":"JEUR","exchange":"XETR","status":"ok","logoid":"jpmorgan"}

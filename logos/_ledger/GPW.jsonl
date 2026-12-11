@@ -1019,3 +1019,4 @@
 {"symbol":"SPR_C","exchange":"GPW","status":"ok","logoid":"spyrosoft-sa"}
 {"symbol":"PHX","exchange":"GPW","status":"nologo","logoid":null}
 {"symbol":"IMC_C","exchange":"GPW","status":"ok","logoid":"imcompany"}
+{"symbol":"VOT_C","exchange":"GPW","status":"ok","logoid":"votum"}

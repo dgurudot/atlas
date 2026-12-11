@@ -2904,3 +2904,10 @@
 {"symbol":"VEGI","exchange":"BMV","status":"ok","logoid":"ishares"}
 {"symbol":"XDWS/N","exchange":"BMV","status":"ok","logoid":"dws"}
 {"symbol":"XDGXX/N","exchange":"BMV","status":"ok","logoid":"dws"}
+{"symbol":"EMLC1/N","exchange":"BMV","status":"ok","logoid":"vaneck"}
+{"symbol":"QGRW1/N","exchange":"BMV","status":"ok","logoid":"wisdomtree"}
+{"symbol":"AIPO/N","exchange":"BMV","status":"ok","logoid":"hanetf-icav-airline-hotel-cruise"}
+{"symbol":"BN2/N","exchange":"BMV","status":"ok","logoid":"brookfield"}
+{"symbol":"VOE","exchange":"BMV","status":"ok","logoid":"vanguard"}
+{"symbol":"SUSEMX/N","exchange":"BMV","status":"ok","logoid":"ishares"}
+{"symbol":"UI","exchange":"BMV","status":"ok","logoid":"ubiquiti-networks"}

@@ -3198,3 +3198,7 @@
 {"symbol":"VACH","exchange":"SIX","status":"ok","logoid":"vanguard"}
 {"symbol":"SEPE.EUR","exchange":"SIX","status":"ok","logoid":"spdr-sandp500-etf-tr"}
 {"symbol":"MSAI.USD","exchange":"SIX","status":"ok","logoid":"morgan-stanley"}
+{"symbol":"CCLO","exchange":"SIX","status":"ok","logoid":"invesco"}
+{"symbol":"XFLN","exchange":"SIX","status":"ok","logoid":"dws"}
+{"symbol":"WIDE","exchange":"SIX","status":"ok","logoid":"amundi"}
+{"symbol":"NET","exchange":"SIX","status":"ok","logoid":"cloudflare-inc"}

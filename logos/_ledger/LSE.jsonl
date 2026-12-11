@@ -16221,3 +16221,8 @@
 {"symbol":"MWAC","exchange":"LSE","status":"ok","logoid":"amundi"}
 {"symbol":"WID2","exchange":"LSE","status":"ok","logoid":"amundi"}
 {"symbol":"0GJ1","exchange":"LSE","status":"ok","logoid":"mag-interactive-ab"}
+{"symbol":"HDVI","exchange":"LSE","status":"ok","logoid":"ishares"}
+{"symbol":"WLDV","exchange":"LSE","status":"ok","logoid":"ishares"}
+{"symbol":"WTPG","exchange":"LSE","status":"nologo","logoid":null}
+{"symbol":"WTPM","exchange":"LSE","status":"nologo","logoid":null}
+{"symbol":"0Y7F","exchange":"LSE","status":"ok","logoid":"ubs-group"}

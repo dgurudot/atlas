@@ -5906,3 +5906,17 @@
 {"symbol":"NACB","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"EZSX","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"BHAI","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"APLG","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"ACOR","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"BHAI","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"BWEM","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"DRTG","exchange":"NASDAQ","status":"ok","logoid":"wisdomtree"}
+{"symbol":"AOMC","exchange":"NASDAQ","status":"ok","logoid":"odyssey-marine-exploration"}
+{"symbol":"DRTU","exchange":"NASDAQ","status":"ok","logoid":"wisdomtree"}
+{"symbol":"DRTW","exchange":"NASDAQ","status":"ok","logoid":"wisdomtree"}
+{"symbol":"HWHY","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"BHAI","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"BWEM","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"APLG","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"ACOR","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"HWHY","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}

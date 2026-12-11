@@ -5700,3 +5700,16 @@
 {"symbol":"YALM","exchange":"XETR","status":"nologo","logoid":null}
 {"symbol":"WNUE","exchange":"XETR","status":"ok","logoid":"wisdomtree"}
 {"symbol":"JEUR","exchange":"XETR","status":"ok","logoid":"jpmorgan"}
+{"symbol":"AVDE","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"AVDB","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"AWVA","exchange":"XETR","status":"ok","logoid":"ishares"}
+{"symbol":"HDVI","exchange":"XETR","status":"ok","logoid":"ishares"}
+{"symbol":"AWVD","exchange":"XETR","status":"ok","logoid":"ishares"}
+{"symbol":"4OIL","exchange":"XETR","status":"ok","logoid":"graniteshares"}
+{"symbol":"HDVV","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"4SIL","exchange":"XETR","status":"ok","logoid":"graniteshares"}
+{"symbol":"WLDV","exchange":"XETR","status":"ok","logoid":"ishares"}
+{"symbol":"FNNA","exchange":"XETR","status":"ok","logoid":"graniteshares"}
+{"symbol":"GKMA","exchange":"XETR","status":"ok","logoid":"legal-and-general"}
+{"symbol":"KMAS","exchange":"XETR","status":"ok","logoid":"legal-and-general"}
+{"symbol":"S9GF","exchange":"XETR","status":"ok","logoid":"spdr-sandp500-etf-tr"}

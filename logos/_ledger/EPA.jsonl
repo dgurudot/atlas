@@ -4122,3 +4122,6 @@
 {"symbol":"MWAC","exchange":"EPA","status":"ok","logoid":"amundi"}
 {"symbol":"JSHI","exchange":"EPA","status":"nologo","logoid":null}
 {"symbol":"CTECH","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"YAIA2","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"YASA2","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"ALVAN","exchange":"EPA","status":"ok","logoid":"technicolor-bsa-2024"}

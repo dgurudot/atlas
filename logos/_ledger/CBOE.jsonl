@@ -2189,3 +2189,12 @@
 {"symbol":"QC","exchange":"CBOE","status":"ok","logoid":"metal/copper"}
 {"symbol":"STSY","exchange":"CBOE","status":"failed","logoid":null,"source":"polygon"}
 {"symbol":"STSY","exchange":"CBOE","status":"ok","logoid":"ishares"}
+{"symbol":"BITH","exchange":"CBOE","status":"ok","logoid":"volatility-shares-trust-2x-bitcoin-strategy-etf"}
+{"symbol":"GLDU","exchange":"CBOE","status":"ok","logoid":"volatility-shares-trust-2x-bitcoin-strategy-etf"}
+{"symbol":"OILY","exchange":"CBOE","status":"ok","logoid":"volatility-shares-trust-2x-bitcoin-strategy-etf"}
+{"symbol":"ETHK","exchange":"CBOE","status":"ok","logoid":"volatility-shares-trust-2x-bitcoin-strategy-etf"}
+{"symbol":"CAV","exchange":"CBOE","status":"ok","logoid":"vaneck"}
+{"symbol":"NATX","exchange":"CBOE","status":"ok","logoid":"volatility-shares-trust-2x-bitcoin-strategy-etf"}
+{"symbol":"SLVK","exchange":"CBOE","status":"ok","logoid":"volatility-shares-trust-2x-bitcoin-strategy-etf"}
+{"symbol":"NYV","exchange":"CBOE","status":"ok","logoid":"vaneck"}
+{"symbol":"PREI","exchange":"CBOE","status":"ok","logoid":"pgim-active-aggregate-bond-etf"}

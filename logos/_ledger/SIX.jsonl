@@ -3202,3 +3202,5 @@
 {"symbol":"XFLN","exchange":"SIX","status":"ok","logoid":"dws"}
 {"symbol":"WIDE","exchange":"SIX","status":"ok","logoid":"amundi"}
 {"symbol":"NET","exchange":"SIX","status":"ok","logoid":"cloudflare-inc"}
+{"symbol":"VEAD","exchange":"SIX","status":"ok","logoid":"vanguard"}
+{"symbol":"VEAA","exchange":"SIX","status":"ok","logoid":"vanguard"}

@@ -3517,3 +3517,9 @@
 {"symbol":"PREI","exchange":"AMEX","status":"ok","logoid":"pgim-active-aggregate-bond-etf"}
 {"symbol":"CWIE","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"CWEM","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"DWTS","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"JBAI","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"UWTU","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"JBAI","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"DWTS","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"UWTU","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}

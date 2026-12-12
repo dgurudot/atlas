@@ -5920,3 +5920,10 @@
 {"symbol":"APLG","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"ACOR","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
 {"symbol":"HWHY","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"ACOR","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"HWHY","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"DIRT","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"GVAI","exchange":"NASDAQ","status":"ok","logoid":"calisa-acquisition"}
+{"symbol":"DIRT","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"ACOR","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"HWHY","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}

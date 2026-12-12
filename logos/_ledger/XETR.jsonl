@@ -5713,3 +5713,8 @@
 {"symbol":"GKMA","exchange":"XETR","status":"ok","logoid":"legal-and-general"}
 {"symbol":"KMAS","exchange":"XETR","status":"ok","logoid":"legal-and-general"}
 {"symbol":"S9GF","exchange":"XETR","status":"ok","logoid":"spdr-sandp500-etf-tr"}
+{"symbol":"GQUI","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"GQEI","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"GQWI","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"SPFC","exchange":"XETR","status":"ok","logoid":"spdr-sandp500-etf-tr"}
+{"symbol":"SAWE","exchange":"XETR","status":"ok","logoid":"spdr-sandp500-etf-tr"}

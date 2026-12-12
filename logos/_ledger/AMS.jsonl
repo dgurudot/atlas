@@ -1801,3 +1801,6 @@
 {"symbol":"VEHI","exchange":"AMS","status":"ok","logoid":"vanguard"}
 {"symbol":"HDVI","exchange":"AMS","status":"ok","logoid":"ishares"}
 {"symbol":"WLDV","exchange":"AMS","status":"ok","logoid":"ishares"}
+{"symbol":"ACDV","exchange":"AMS","status":"ok","logoid":"ishares"}
+{"symbol":"ADVI","exchange":"AMS","status":"ok","logoid":"ishares"}
+{"symbol":"QEV","exchange":"AMS","status":"ok","logoid":"spear-investments-i-bv-ordinary-shares"}

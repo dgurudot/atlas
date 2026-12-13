@@ -3523,3 +3523,5 @@
 {"symbol":"JBAI","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"DWTS","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"UWTU","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"UWTU","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"UWTU","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}

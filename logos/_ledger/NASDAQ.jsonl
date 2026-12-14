@@ -5927,3 +5927,10 @@
 {"symbol":"DIRT","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"ACOR","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"HWHY","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"AVRX","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"FMND","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"FBLL","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"AASE","exchange":"NASDAQ","status":"ok","logoid":"global-acquisitions"}
+{"symbol":"FBLL","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"AVRX","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"FMND","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}

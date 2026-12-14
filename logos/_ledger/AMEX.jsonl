@@ -3525,3 +3525,5 @@
 {"symbol":"UWTU","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}
 {"symbol":"UWTU","exchange":"AMEX","status":"nologo","logoid":null}
 {"symbol":"UWTU","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"GATR","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"GATR","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}

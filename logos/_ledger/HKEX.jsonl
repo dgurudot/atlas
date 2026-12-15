@@ -5766,3 +5766,7 @@
 {"symbol":"2985","exchange":"HKEX","status":"ok","logoid":"ali-health"}
 {"symbol":"7548","exchange":"HKEX","status":"nologo","logoid":null}
 {"symbol":"7248","exchange":"HKEX","status":"ok","logoid":"global-x"}
+{"symbol":"2437","exchange":"HKEX","status":"nologo","logoid":null}
+{"symbol":"9548","exchange":"HKEX","status":"nologo","logoid":null}
+{"symbol":"87248","exchange":"HKEX","status":"ok","logoid":"global-x"}
+{"symbol":"87548","exchange":"HKEX","status":"nologo","logoid":null}

@@ -5934,3 +5934,10 @@
 {"symbol":"FBLL","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"AVRX","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"FMND","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"BSML","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"GWTT","exchange":"NASDAQ","status":"ok","logoid":"northern-trust"}
+{"symbol":"SLTE","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"WNTN","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"BSML","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"SLTE","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"WNTN","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}

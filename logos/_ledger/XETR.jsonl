@@ -5718,3 +5718,7 @@
 {"symbol":"GQWI","exchange":"XETR","status":"nologo","logoid":null}
 {"symbol":"SPFC","exchange":"XETR","status":"ok","logoid":"spdr-sandp500-etf-tr"}
 {"symbol":"SAWE","exchange":"XETR","status":"ok","logoid":"spdr-sandp500-etf-tr"}
+{"symbol":"GAAS","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"GAAE","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"GAIE","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"GIPF","exchange":"XETR","status":"nologo","logoid":null}

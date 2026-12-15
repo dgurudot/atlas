@@ -2347,3 +2347,5 @@
 {"symbol":"MCHE","exchange":"ASX","status":"ok","logoid":"cgunmf-etf-units"}
 {"symbol":"SVA","exchange":"ASX","status":"ok","logoid":"regener8-resources-nl"}
 {"symbol":"SP2","exchange":"ASX","status":"nologo","logoid":null}
+{"symbol":"SAU","exchange":"ASX","status":"nologo","logoid":null}
+{"symbol":"HEGL","exchange":"ASX","status":"ok","logoid":"perpetual-limited"}

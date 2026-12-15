@@ -4125,3 +4125,15 @@
 {"symbol":"YAIA2","exchange":"EPA","status":"nologo","logoid":null}
 {"symbol":"YASA2","exchange":"EPA","status":"nologo","logoid":null}
 {"symbol":"ALVAN","exchange":"EPA","status":"ok","logoid":"technicolor-bsa-2024"}
+{"symbol":"GAPF","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"APEA","exchange":"EPA","status":"ok","logoid":"ishares"}
+{"symbol":"GIED","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"GAIE","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"GISI","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"NPEA","exchange":"EPA","status":"ok","logoid":"ishares"}
+{"symbol":"MPEA","exchange":"EPA","status":"ok","logoid":"ishares"}
+{"symbol":"WALL","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"MINE-XPAR","exchange":"EPA","status":"ok","logoid":"coinshares"}
+{"symbol":"GQEI-ETFP","exchange":"EPA","status":"ok","logoid":"golden-sachs-etf-trust-goldman"}
+{"symbol":"GQUI-ETFP","exchange":"EPA","status":"ok","logoid":"golden-sachs-etf-trust-goldman"}
+{"symbol":"GQWI-ETFP","exchange":"EPA","status":"ok","logoid":"golden-sachs-etf-trust-goldman"}

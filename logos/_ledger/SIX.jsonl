@@ -3204,3 +3204,8 @@
 {"symbol":"NET","exchange":"SIX","status":"ok","logoid":"cloudflare-inc"}
 {"symbol":"VEAD","exchange":"SIX","status":"ok","logoid":"vanguard"}
 {"symbol":"VEAA","exchange":"SIX","status":"ok","logoid":"vanguard"}
+{"symbol":"CEU2","exchange":"SIX","status":"ok","logoid":"amundi"}
+{"symbol":"SRHE","exchange":"SIX","status":"ok","logoid":"amundi"}
+{"symbol":"BTCD","exchange":"SIX","status":"ok","logoid":"15-ficas-active-crypto-etp"}
+{"symbol":"SPORT","exchange":"SIX","status":"ok","logoid":"evolva-n"}
+{"symbol":"JMAG.EUR","exchange":"SIX","status":"ok","logoid":"jpmorgan"}

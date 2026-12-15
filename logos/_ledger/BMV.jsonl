@@ -2912,3 +2912,15 @@
 {"symbol":"SUSEMX/N","exchange":"BMV","status":"ok","logoid":"ishares"}
 {"symbol":"UI","exchange":"BMV","status":"ok","logoid":"ubiquiti-networks"}
 {"symbol":"LYTE/N","exchange":"BMV","status":"ok","logoid":"hanetf-icav-airline-hotel-cruise"}
+{"symbol":"INCA/O-1","exchange":"BMV","status":"nologo","logoid":null}
+{"symbol":"CBK/N","exchange":"BMV","status":"ok","logoid":"commerzbank"}
+{"symbol":"LBTYA/N","exchange":"BMV","status":"ok","logoid":"liberty-global"}
+{"symbol":"IAG1/N","exchange":"BMV","status":"ok","logoid":"ia-financial"}
+{"symbol":"PPLI","exchange":"BMV","status":"ok","logoid":"iac-interactivecorp"}
+{"symbol":"CSL1","exchange":"BMV","status":"ok","logoid":"carlisle-cos"}
+{"symbol":"PSON/N","exchange":"BMV","status":"ok","logoid":"pearson"}
+{"symbol":"GBLB/N","exchange":"BMV","status":"ok","logoid":"gbl"}
+{"symbol":"MMS","exchange":"BMV","status":"ok","logoid":"maximus"}
+{"symbol":"USPH","exchange":"BMV","status":"ok","logoid":"us-physical-therapy"}
+{"symbol":"VOD/N","exchange":"BMV","status":"ok","logoid":"vodafone"}
+{"symbol":"XDND/N","exchange":"BMV","status":"ok","logoid":"dws"}

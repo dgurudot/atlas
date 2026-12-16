@@ -3542,3 +3542,12 @@
 {"symbol":"STXV","exchange":"AMEX","status":"ok","logoid":"strive"}
 {"symbol":"KEI","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}
 {"symbol":"KGRD","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"BERK","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"KGRD","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"KEI","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"MTLX","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"JBND","exchange":"AMEX","status":"ok","logoid":"jpmorgan"}
+{"symbol":"BERK","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"KEI","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"MTLX","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"KGRD","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}

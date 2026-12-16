@@ -5941,3 +5941,9 @@
 {"symbol":"BSML","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
 {"symbol":"SLTE","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
 {"symbol":"WNTN","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"BSML","exchange":"NASDAQ","status":"ok","logoid":"bny-mellon-core-bond-etf"}
+{"symbol":"WNTN","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"SLTE","exchange":"NASDAQ","status":"ok","logoid":"fulcrum-therapeutics"}
+{"symbol":"NTAQU","exchange":"NASDAQ","status":"ok","logoid":"krakacquisition"}
+{"symbol":"NTAQ","exchange":"NASDAQ","status":"ok","logoid":"krakacquisition"}
+{"symbol":"WNTN","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}

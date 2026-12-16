@@ -3209,3 +3209,7 @@
 {"symbol":"BTCD","exchange":"SIX","status":"ok","logoid":"15-ficas-active-crypto-etp"}
 {"symbol":"SPORT","exchange":"SIX","status":"ok","logoid":"evolva-n"}
 {"symbol":"JMAG.EUR","exchange":"SIX","status":"ok","logoid":"jpmorgan"}
+{"symbol":"HWSF","exchange":"SIX","status":"nologo","logoid":null}
+{"symbol":"WGDR.USD","exchange":"SIX","status":"ok","logoid":"wisdomtree"}
+{"symbol":"TIGE.USD","exchange":"SIX","status":"ok","logoid":"rowe-price"}
+{"symbol":"TIGE","exchange":"SIX","status":"ok","logoid":"rowe-price"}

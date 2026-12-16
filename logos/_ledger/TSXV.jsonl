@@ -1512,3 +1512,5 @@
 {"symbol":"MIA","exchange":"TSXV","status":"nologo","logoid":null}
 {"symbol":"NSR","exchange":"TSXV","status":"ok","logoid":"copper-lake-resources-ltd"}
 {"symbol":"AZSC","exchange":"TSXV","status":"ok","logoid":"barksdale-resources"}
+{"symbol":"TKZ","exchange":"TSXV","status":"ok","logoid":"lucky-minerals"}
+{"symbol":"WATR","exchange":"TSXV","status":"ok","logoid":"current-water-technologies"}

@@ -2924,3 +2924,6 @@
 {"symbol":"USPH","exchange":"BMV","status":"ok","logoid":"us-physical-therapy"}
 {"symbol":"VOD/N","exchange":"BMV","status":"ok","logoid":"vodafone"}
 {"symbol":"XDND/N","exchange":"BMV","status":"ok","logoid":"dws"}
+{"symbol":"CWB","exchange":"BMV","status":"ok","logoid":"spdr-sandp500-etf-tr"}
+{"symbol":"WDNA1/N","exchange":"BMV","status":"ok","logoid":"wisdomtree"}
+{"symbol":"NVDU","exchange":"BMV","status":"ok","logoid":"direxion"}

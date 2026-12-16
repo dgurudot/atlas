@@ -649,3 +649,6 @@
 {"symbol":"CPKCL1","exchange":"BCS","status":"ok","logoid":"chesapeake-utilities"}
 {"symbol":"MINERA1","exchange":"BCS","status":"ok","logoid":"minera-valparaiso"}
 {"symbol":"PEPCL1","exchange":"BCS","status":"ok","logoid":"pepsico"}
+{"symbol":"CFI_LCPHBE0","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"JNJ1","exchange":"BCS","status":"ok","logoid":"johnson-and-johnson"}
+{"symbol":"CFI_LCPHDE0","exchange":"BCS","status":"ok","logoid":"link-capital-partn-fi-link-hollyp-ix-usd-d"}

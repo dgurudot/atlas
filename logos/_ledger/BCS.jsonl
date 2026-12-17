@@ -652,3 +652,16 @@
 {"symbol":"CFI_LCPHBE0","exchange":"BCS","status":"nologo","logoid":null}
 {"symbol":"JNJ1","exchange":"BCS","status":"ok","logoid":"johnson-and-johnson"}
 {"symbol":"CFI_LCPHDE0","exchange":"BCS","status":"ok","logoid":"link-capital-partn-fi-link-hollyp-ix-usd-d"}
+{"symbol":"CFIMBQLCDA0","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFMBCIG20C0","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFIALRAF_E1","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFMBCIG50C0","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFMBCIG80C0","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFIASXIB_E","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"COST","exchange":"BCS","status":"ok","logoid":"costco-wholesale"}
+{"symbol":"CFI_LVRUAE1","exchange":"BCS","status":"ok","logoid":"larrain-vial-activos-sa-admin-gen-fi-lv-patio-renta-inmobiliaria-i-a"}
+{"symbol":"CFIMC8B_E0","exchange":"BCS","status":"ok","logoid":"moneda-carlyle-partners-viii-fondo-de-inversion-2021-160633-series-b"}
+{"symbol":"AMGN1","exchange":"BCS","status":"ok","logoid":"amgen"}
+{"symbol":"HABITAT0","exchange":"BCS","status":"ok","logoid":"afp-habitat-sa"}
+{"symbol":"WFCCL1","exchange":"BCS","status":"ok","logoid":"wells-fargo"}
+{"symbol":"INGEVEC0","exchange":"BCS","status":"ok","logoid":"ingevec-sa"}

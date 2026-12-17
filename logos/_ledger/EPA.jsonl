@@ -4137,3 +4137,9 @@
 {"symbol":"GQEI-ETFP","exchange":"EPA","status":"ok","logoid":"golden-sachs-etf-trust-goldman"}
 {"symbol":"GQUI-ETFP","exchange":"EPA","status":"ok","logoid":"golden-sachs-etf-trust-goldman"}
 {"symbol":"GQWI-ETFP","exchange":"EPA","status":"ok","logoid":"golden-sachs-etf-trust-goldman"}
+{"symbol":"HEAL","exchange":"EPA","status":"ok","logoid":"ishares"}
+{"symbol":"DGTL","exchange":"EPA","status":"ok","logoid":"ishares"}
+{"symbol":"MSWIA","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"MSWIN","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"NOGV","exchange":"EPA","status":"ok","logoid":"natixis-etf-trust-natixis-loomis"}
+{"symbol":"NLGR","exchange":"EPA","status":"ok","logoid":"natixis-etf-trust-natixis-loomis"}

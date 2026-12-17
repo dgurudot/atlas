@@ -2927,3 +2927,6 @@
 {"symbol":"CWB","exchange":"BMV","status":"ok","logoid":"spdr-sandp500-etf-tr"}
 {"symbol":"WDNA1/N","exchange":"BMV","status":"ok","logoid":"wisdomtree"}
 {"symbol":"NVDU","exchange":"BMV","status":"ok","logoid":"direxion"}
+{"symbol":"ID33MX/N","exchange":"BMV","status":"ok","logoid":"ishares"}
+{"symbol":"XCS6/N","exchange":"BMV","status":"ok","logoid":"dws"}
+{"symbol":"IUSZ/N","exchange":"BMV","status":"ok","logoid":"ishares"}

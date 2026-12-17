@@ -1020,3 +1020,5 @@
 {"symbol":"PHX","exchange":"GPW","status":"nologo","logoid":null}
 {"symbol":"IMC_C","exchange":"GPW","status":"ok","logoid":"imcompany"}
 {"symbol":"VOT_C","exchange":"GPW","status":"ok","logoid":"votum"}
+{"symbol":"PGE_C","exchange":"GPW","status":"ok","logoid":"pge"}
+{"symbol":"PAS_C","exchange":"GPW","status":"ok","logoid":"passus"}

@@ -2349,3 +2349,5 @@
 {"symbol":"SP2","exchange":"ASX","status":"nologo","logoid":null}
 {"symbol":"SAU","exchange":"ASX","status":"nologo","logoid":null}
 {"symbol":"HEGL","exchange":"ASX","status":"ok","logoid":"perpetual-limited"}
+{"symbol":"ATW","exchange":"ASX","status":"nologo","logoid":null}
+{"symbol":"CDV","exchange":"ASX","status":"nologo","logoid":null}

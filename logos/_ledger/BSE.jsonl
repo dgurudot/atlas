@@ -5456,3 +5456,6 @@
 {"symbol":"MOMID100","exchange":"BSE","status":"ok","logoid":"motilal"}
 {"symbol":"VERITASFIN","exchange":"BSE","status":"nologo","logoid":null}
 {"symbol":"MONIFTY","exchange":"BSE","status":"ok","logoid":"motilal"}
+{"symbol":"FIBE","exchange":"BSE","status":"nologo","logoid":null}
+{"symbol":"LALBABA","exchange":"BSE","status":"nologo","logoid":null}
+{"symbol":"KRISHNAGVK","exchange":"BSE","status":"ok","logoid":"oriental-hotels"}

@@ -16245,3 +16245,6 @@
 {"symbol":"GQUI","exchange":"LSE","status":"ok","logoid":"golden-sachs-etf-trust-goldman"}
 {"symbol":"GQIU","exchange":"LSE","status":"ok","logoid":"golden-sachs-etf-trust-goldman"}
 {"symbol":"0QIE","exchange":"LSE","status":"ok","logoid":"fynske-bank-a-s"}
+{"symbol":"KNA","exchange":"LSE","status":"nologo","logoid":null}
+{"symbol":"KNGA","exchange":"LSE","status":"nologo","logoid":null}
+{"symbol":"0DTR","exchange":"LSE","status":"ok","logoid":"bioton"}

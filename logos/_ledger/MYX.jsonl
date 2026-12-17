@@ -1183,3 +1183,15 @@
 {"symbol":"CAMBIOT","exchange":"MYX","status":"ok","logoid":"china-asset-mgt-co"}
 {"symbol":"SCA","exchange":"MYX","status":"nologo","logoid":null}
 {"symbol":"KKMART","exchange":"MYX","status":"nologo","logoid":null}
+{"symbol":"CITAGLB-PA","exchange":"MYX","status":"ok","logoid":"wz-satu"}
+{"symbol":"EVD-PA","exchange":"MYX","status":"ok","logoid":"evd-berhad"}
+{"symbol":"FINTEC-PA","exchange":"MYX","status":"ok","logoid":"fintec-global-berhad"}
+{"symbol":"FOCUS-PA","exchange":"MYX","status":"ok","logoid":"focus-dynamics-berhad"}
+{"symbol":"PERDANA-PA","exchange":"MYX","status":"ok","logoid":"perdana-petroleum-berhad"}
+{"symbol":"LBS-PA","exchange":"MYX","status":"ok","logoid":"lbs-bina"}
+{"symbol":"PERMAJU-PA","exchange":"MYX","status":"ok","logoid":"permaju-industries-bhd"}
+{"symbol":"SPSETIA-PA","exchange":"MYX","status":"ok","logoid":"sp-setia"}
+{"symbol":"PGF-PA","exchange":"MYX","status":"ok","logoid":"pgf-capital-berhad"}
+{"symbol":"SPSETIA-PC","exchange":"MYX","status":"ok","logoid":"sp-setia"}
+{"symbol":"XOX-PA","exchange":"MYX","status":"ok","logoid":"xox-technology-berhad"}
+{"symbol":"TXCD-PA","exchange":"MYX","status":"ok","logoid":"txcd-berhad"}

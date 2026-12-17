@@ -2734,3 +2734,6 @@
 {"symbol":"PRNX11","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
 {"symbol":"CHDC34","exchange":"BMFBOVESPA","status":"ok","logoid":"church-and-dwight"}
 {"symbol":"STAY11","exchange":"BMFBOVESPA","status":"ok","logoid":"fii-vect-renci-er"}
+{"symbol":"MOND11","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
+{"symbol":"DEBX11","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
+{"symbol":"W2EX34","exchange":"BMFBOVESPA","status":"ok","logoid":"wex"}

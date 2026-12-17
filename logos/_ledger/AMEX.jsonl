@@ -3551,3 +3551,10 @@
 {"symbol":"KEI","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}
 {"symbol":"MTLX","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}
 {"symbol":"KGRD","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"KEI","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"MTLX","exchange":"AMEX","status":"ok","logoid":"direxion"}
+{"symbol":"KGRD","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"TAIV","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"KEI","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"KGRD","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"TAIV","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}

@@ -3696,3 +3696,6 @@
 {"symbol":"VERITASFIN","exchange":"NSE","status":"nologo","logoid":null}
 {"symbol":"MOMID100","exchange":"NSE","status":"ok","logoid":"motilal"}
 {"symbol":"MONIFTY","exchange":"NSE","status":"ok","logoid":"motilal"}
+{"symbol":"FIBE","exchange":"NSE","status":"nologo","logoid":null}
+{"symbol":"LALBABA","exchange":"NSE","status":"nologo","logoid":null}
+{"symbol":"KRISHNAGVK","exchange":"NSE","status":"ok","logoid":"oriental-hotels"}

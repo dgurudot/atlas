@@ -5947,3 +5947,7 @@
 {"symbol":"NTAQU","exchange":"NASDAQ","status":"ok","logoid":"krakacquisition"}
 {"symbol":"NTAQ","exchange":"NASDAQ","status":"ok","logoid":"krakacquisition"}
 {"symbol":"WNTN","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"JUSE","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"LIS","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"JUSE","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"LIS","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}

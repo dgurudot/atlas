@@ -5735,3 +5735,12 @@
 {"symbol":"F2B79","exchange":"XETR","status":"ok","logoid":"ishares"}
 {"symbol":"F2B78","exchange":"XETR","status":"ok","logoid":"ishares"}
 {"symbol":"FQDVK","exchange":"XETR","status":"ok","logoid":"ishares"}
+{"symbol":"KMCA","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"KDEF","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"UTPS","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"FIBCQ","exchange":"XETR","status":"ok","logoid":"ishares"}
+{"symbol":"FIS3C","exchange":"XETR","status":"ok","logoid":"ishares"}
+{"symbol":"BLFT","exchange":"XETR","status":"ok","logoid":"dws"}
+{"symbol":"UFLT","exchange":"XETR","status":"ok","logoid":"amundi"}
+{"symbol":"XAWD","exchange":"XETR","status":"ok","logoid":"dws"}
+{"symbol":"XACW","exchange":"XETR","status":"ok","logoid":"dws"}

@@ -3214,3 +3214,5 @@
 {"symbol":"TIGE.USD","exchange":"SIX","status":"ok","logoid":"rowe-price"}
 {"symbol":"TIGE","exchange":"SIX","status":"ok","logoid":"rowe-price"}
 {"symbol":"TUSE.USD","exchange":"SIX","status":"ok","logoid":"rowe-price"}
+{"symbol":"VAEH","exchange":"SIX","status":"ok","logoid":"vanguard"}
+{"symbol":"OG35.EUR","exchange":"SIX","status":"ok","logoid":"ossi-lux-omjn-1c-e"}

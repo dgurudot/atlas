@@ -667,3 +667,4 @@
 {"symbol":"THOR","exchange":"CSE","status":"ok","logoid":"patriot-resources"}
 {"symbol":"PALM","exchange":"CSE","status":"ok","logoid":"panther-metals-plc-ord-npv"}
 {"symbol":"DARK","exchange":"CSE","status":"ok","logoid":"dark-star-minerals"}
+{"symbol":"LELV","exchange":"CSE","status":"nologo","logoid":null}

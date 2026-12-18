@@ -953,3 +953,10 @@
 {"symbol":"NINFRA","exchange":"OMXSTO","status":"ok","logoid":"netel-ab-npv"}
 {"symbol":"AHTSO","exchange":"OMXSTO","status":"ok","logoid":"2020-bulkers-ltd"}
 {"symbol":"FREEM_BTA","exchange":"OMXSTO","status":"nologo","logoid":null}
+{"symbol":"BESQAB_PREF_B","exchange":"OMXSTO","status":"ok","logoid":"besqab-ab"}
+{"symbol":"EMIL_PREF","exchange":"OMXSTO","status":"ok","logoid":"fastighetsbolaget-emilshus-ab"}
+{"symbol":"HERMAO","exchange":"OMXSTO","status":"ok","logoid":"hermana-asa"}
+{"symbol":"K2A_PREF","exchange":"OMXSTO","status":"ok","logoid":"k2a-knaust-and-andersson-fastigheter-b"}
+{"symbol":"NP3_PREF","exchange":"OMXSTO","status":"ok","logoid":"np3-fastigheter-ab-npv"}
+{"symbol":"PPGO","exchange":"OMXSTO","status":"ok","logoid":"pioneer-property-asa"}
+{"symbol":"TINGS_PREF","exchange":"OMXSTO","status":"ok","logoid":"tingsvalvet-pref"}

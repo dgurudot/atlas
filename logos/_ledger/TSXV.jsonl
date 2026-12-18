@@ -1514,3 +1514,6 @@
 {"symbol":"AZSC","exchange":"TSXV","status":"ok","logoid":"barksdale-resources"}
 {"symbol":"TKZ","exchange":"TSXV","status":"ok","logoid":"lucky-minerals"}
 {"symbol":"WATR","exchange":"TSXV","status":"ok","logoid":"current-water-technologies"}
+{"symbol":"AQM","exchange":"TSXV","status":"nologo","logoid":null}
+{"symbol":"GOWC.P","exchange":"TSXV","status":"nologo","logoid":null}
+{"symbol":"WTWO","exchange":"TSXV","status":"nologo","logoid":null}

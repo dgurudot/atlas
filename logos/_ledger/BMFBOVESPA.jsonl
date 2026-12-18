@@ -2737,3 +2737,5 @@
 {"symbol":"MOND11","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
 {"symbol":"DEBX11","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
 {"symbol":"W2EX34","exchange":"BMFBOVESPA","status":"ok","logoid":"wex"}
+{"symbol":"LSII11","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
+{"symbol":"BIMA11","exchange":"BMFBOVESPA","status":"ok","logoid":"banco-do-brasil"}

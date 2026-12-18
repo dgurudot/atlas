@@ -2913,3 +2913,5 @@
 {"symbol":"KACQ.U","exchange":"NYSE","status":"nologo","logoid":null}
 {"symbol":"JEMP","exchange":"NYSE","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"KACQ.U","exchange":"NYSE","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"JOHI","exchange":"NYSE","status":"ok","logoid":"perpetual-limited"}
+{"symbol":"LCLG","exchange":"NYSE","status":"ok","logoid":"vegtech"}

@@ -665,3 +665,6 @@
 {"symbol":"HABITAT0","exchange":"BCS","status":"ok","logoid":"afp-habitat-sa"}
 {"symbol":"WFCCL1","exchange":"BCS","status":"ok","logoid":"wells-fargo"}
 {"symbol":"INGEVEC0","exchange":"BCS","status":"ok","logoid":"ingevec-sa"}
+{"symbol":"CFIASXIB_E1","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFI_PCP8CE0","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFIMC8B_E1","exchange":"BCS","status":"ok","logoid":"moneda-carlyle-partners-viii-fondo-de-inversion-2021-160633-series-b"}

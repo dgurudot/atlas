@@ -3699,3 +3699,6 @@
 {"symbol":"FIBE","exchange":"NSE","status":"nologo","logoid":null}
 {"symbol":"LALBABA","exchange":"NSE","status":"nologo","logoid":null}
 {"symbol":"KRISHNAGVK","exchange":"NSE","status":"ok","logoid":"oriental-hotels"}
+{"symbol":"ATOMBERG","exchange":"NSE","status":"nologo","logoid":null}
+{"symbol":"PRISMOYO","exchange":"NSE","status":"nologo","logoid":null}
+{"symbol":"INTERISE","exchange":"NSE","status":"ok","logoid":"interise-trust-units"}

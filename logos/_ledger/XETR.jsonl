@@ -5744,3 +5744,7 @@
 {"symbol":"UFLT","exchange":"XETR","status":"ok","logoid":"amundi"}
 {"symbol":"XAWD","exchange":"XETR","status":"ok","logoid":"dws"}
 {"symbol":"XACW","exchange":"XETR","status":"ok","logoid":"dws"}
+{"symbol":"EDME","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"SCCX","exchange":"XETR","status":"ok","logoid":"dws"}
+{"symbol":"SCFD","exchange":"XETR","status":"ok","logoid":"dws"}
+{"symbol":"XEZF","exchange":"XETR","status":"ok","logoid":"dws"}

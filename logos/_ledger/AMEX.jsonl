@@ -3566,3 +3566,8 @@
 {"symbol":"KGRD","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"KEI","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}
 {"symbol":"TAIV","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"KEI","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"TAIV","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"ORO","exchange":"AMEX","status":"ok","logoid":"arrow-funds"}
+{"symbol":"KEI","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"TAIV","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}

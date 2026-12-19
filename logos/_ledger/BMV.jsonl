@@ -2939,3 +2939,6 @@
 {"symbol":"SN1/N","exchange":"BMV","status":"ok","logoid":"smith-and-nephew"}
 {"symbol":"VTC","exchange":"BMV","status":"ok","logoid":"vanguard"}
 {"symbol":"SW/N","exchange":"BMV","status":"ok","logoid":"sodexo"}
+{"symbol":"ONC/N","exchange":"BMV","status":"ok","logoid":"beigene-ltd"}
+{"symbol":"WKHS","exchange":"BMV","status":"ok","logoid":"workhorse"}
+{"symbol":"XNDU/N","exchange":"BMV","status":"ok","logoid":"dws"}

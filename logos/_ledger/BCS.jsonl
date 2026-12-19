@@ -668,3 +668,8 @@
 {"symbol":"CFIASXIB_E1","exchange":"BCS","status":"nologo","logoid":null}
 {"symbol":"CFI_PCP8CE0","exchange":"BCS","status":"nologo","logoid":null}
 {"symbol":"CFIMC8B_E1","exchange":"BCS","status":"ok","logoid":"moneda-carlyle-partners-viii-fondo-de-inversion-2021-160633-series-b"}
+{"symbol":"CFI_HAVIXE0","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFIASXIB_E0","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFI_HAVIBE0","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFI_HAVIIE0","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFILGTVA_E1","exchange":"BCS","status":"ok","logoid":"ameris-capital-adm-gen-de-fdos-sa-ameris-nm-guardian-iii-fi-r-usd"}

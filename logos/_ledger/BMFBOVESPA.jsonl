@@ -2739,3 +2739,9 @@
 {"symbol":"W2EX34","exchange":"BMFBOVESPA","status":"ok","logoid":"wex"}
 {"symbol":"LSII11","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
 {"symbol":"BIMA11","exchange":"BMFBOVESPA","status":"ok","logoid":"banco-do-brasil"}
+{"symbol":"CPHG11","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
+{"symbol":"RAIZ44","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
+{"symbol":"RAIZ44F","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
+{"symbol":"RAIZ53","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
+{"symbol":"RAIZ53F","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
+{"symbol":"BSDY39","exchange":"BMFBOVESPA","status":"ok","logoid":"first-trust"}

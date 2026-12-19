@@ -5956,3 +5956,7 @@
 {"symbol":"RW","exchange":"NASDAQ","status":"ok","logoid":"ea-series-trust-rainwater-equity-etf"}
 {"symbol":"LARSU","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"LIS","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"BELW","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"FFM","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"BELW","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"FFM","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}

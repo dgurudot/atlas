@@ -1023,3 +1023,4 @@
 {"symbol":"PGE_C","exchange":"GPW","status":"ok","logoid":"pge"}
 {"symbol":"PAS_C","exchange":"GPW","status":"ok","logoid":"passus"}
 {"symbol":"ETFPZUW140WLD","exchange":"GPW","status":"nologo","logoid":null}
+{"symbol":"ETFPZULONGDUR_C","exchange":"GPW","status":"nologo","logoid":null}

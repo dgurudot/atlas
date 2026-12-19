@@ -2278,3 +2278,13 @@
 {"symbol":"OOOO","exchange":"CBOE","status":"failed","logoid":null,"source":"polygon"}
 {"symbol":"SGIV","exchange":"CBOE","status":"failed","logoid":null,"source":"polygon"}
 {"symbol":"TOOO","exchange":"CBOE","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"ISEM","exchange":"CBOE","status":"nologo","logoid":null}
+{"symbol":"LO","exchange":"CBOE","status":"nologo","logoid":null}
+{"symbol":"SGIV","exchange":"CBOE","status":"nologo","logoid":null}
+{"symbol":"OOOO","exchange":"CBOE","status":"nologo","logoid":null}
+{"symbol":"TOOO","exchange":"CBOE","status":"nologo","logoid":null}
+{"symbol":"OOOO","exchange":"CBOE","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"LO","exchange":"CBOE","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"ISEM","exchange":"CBOE","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"SGIV","exchange":"CBOE","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"TOOO","exchange":"CBOE","status":"failed","logoid":null,"source":"polygon"}

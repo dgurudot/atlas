@@ -960,3 +960,5 @@
 {"symbol":"NP3_PREF","exchange":"OMXSTO","status":"ok","logoid":"np3-fastigheter-ab-npv"}
 {"symbol":"PPGO","exchange":"OMXSTO","status":"ok","logoid":"pioneer-property-asa"}
 {"symbol":"TINGS_PREF","exchange":"OMXSTO","status":"ok","logoid":"tingsvalvet-pref"}
+{"symbol":"IBT_BTA_B","exchange":"OMXSTO","status":"nologo","logoid":null}
+{"symbol":"BLINC_BTA_B","exchange":"OMXSTO","status":"nologo","logoid":null}

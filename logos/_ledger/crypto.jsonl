@@ -24054,3 +24054,15 @@
 {"symbol":"XYZ-OPENAI","exchange":"crypto","status":"nologo","logoid":null}
 {"symbol":"WOLFSTOCK","exchange":"crypto","status":"nologo","logoid":null}
 {"symbol":"XYZ-U","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"AINEX","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"IO-LMT","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"\u5584\u7ef5\u7ef5","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"QUADRA","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"RKSPI","exchange":"crypto","status":"failed","logoid":null,"source":"coingecko"}
+{"symbol":"REROC","exchange":"crypto","status":"failed","logoid":null,"source":"coingecko"}
+{"symbol":"RHONA","exchange":"crypto","status":"failed","logoid":null,"source":"coingecko"}
+{"symbol":"RERIC","exchange":"crypto","status":"failed","logoid":null,"source":"coingecko"}
+{"symbol":"SN53","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}
+{"symbol":"WPEARL","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}
+{"symbol":"WTIC","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}
+{"symbol":"QUADRA","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}

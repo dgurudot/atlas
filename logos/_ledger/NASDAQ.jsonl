@@ -5960,3 +5960,5 @@
 {"symbol":"FFM","exchange":"NASDAQ","status":"nologo","logoid":null}
 {"symbol":"BELW","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"FFM","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"FFM","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"FFM","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}

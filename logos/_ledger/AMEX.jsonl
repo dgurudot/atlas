@@ -3573,3 +3573,6 @@
 {"symbol":"TAIV","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}
 {"symbol":"TAIV","exchange":"AMEX","status":"nologo","logoid":null}
 {"symbol":"TAIV","exchange":"AMEX","status":"failed","logoid":null,"source":"polygon"}
+{"symbol":"TAIV","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"SEPQ","exchange":"AMEX","status":"ok","logoid":"stf-tactical-growth"}
+{"symbol":"TAIV","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}

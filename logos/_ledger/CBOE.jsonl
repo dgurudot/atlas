@@ -2296,3 +2296,4 @@
 {"symbol":"SGIV","exchange":"CBOE","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"TOOO","exchange":"CBOE","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"LO","exchange":"CBOE","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"DQDE","exchange":"CBOE","status":"ok","logoid":"first-trust"}

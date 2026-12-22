@@ -674,3 +674,8 @@
 {"symbol":"CFI_HAVIIE0","exchange":"BCS","status":"nologo","logoid":null}
 {"symbol":"CFILGTVA_E1","exchange":"BCS","status":"ok","logoid":"ameris-capital-adm-gen-de-fdos-sa-ameris-nm-guardian-iii-fi-r-usd"}
 {"symbol":"JNJCL1","exchange":"BCS","status":"ok","logoid":"johnson-and-johnson"}
+{"symbol":"CFIFTMPI_E1","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFI_LCPHAE0","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFI_AGRNAE1","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"AXP1","exchange":"BCS","status":"ok","logoid":"american-express"}
+{"symbol":"ABBV1","exchange":"BCS","status":"ok","logoid":"abbvie"}

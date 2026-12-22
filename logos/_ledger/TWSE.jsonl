@@ -1405,3 +1405,4 @@
 {"symbol":"7861","exchange":"TWSE","status":"ok","logoid":"bellwether-electronic"}
 {"symbol":"7901","exchange":"TWSE","status":"ok","logoid":"da-da-broadband-ltd"}
 {"symbol":"7843","exchange":"TWSE","status":"ok","logoid":"embestor-technology"}
+{"symbol":"7874","exchange":"TWSE","status":"nologo","logoid":null}

@@ -962,3 +962,6 @@
 {"symbol":"TINGS_PREF","exchange":"OMXSTO","status":"ok","logoid":"tingsvalvet-pref"}
 {"symbol":"IBT_BTA_B","exchange":"OMXSTO","status":"nologo","logoid":null}
 {"symbol":"BLINC_BTA_B","exchange":"OMXSTO","status":"nologo","logoid":null}
+{"symbol":"BINV_BTA","exchange":"OMXSTO","status":"nologo","logoid":null}
+{"symbol":"MINEST_BTA","exchange":"OMXSTO","status":"nologo","logoid":null}
+{"symbol":"INDEXO","exchange":"OMXSTO","status":"ok","logoid":"indexo"}

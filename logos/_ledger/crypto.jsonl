@@ -24085,3 +24085,5 @@
 {"symbol":"XMELI","exchange":"crypto","status":"nologo","logoid":null}
 {"symbol":"XTENCENT","exchange":"crypto","status":"nologo","logoid":null}
 {"symbol":"XJD","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"STRATO","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"BBTC","exchange":"crypto","status":"ok","logoid":"crypto/XTVCBBTC"}

@@ -5962,3 +5962,8 @@
 {"symbol":"FFM","exchange":"NASDAQ","status":"failed","logoid":null,"source":"polygon"}
 {"symbol":"FFM","exchange":"NASDAQ","status":"nologo","logoid":null}
 {"symbol":"FFM","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"ANGV","exchange":"NASDAQ","status":"ok","logoid":"sei-exchange-traded-fds-sei"}
+{"symbol":"AATD","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"ANGG","exchange":"NASDAQ","status":"ok","logoid":"sei-exchange-traded-fds-sei"}
+{"symbol":"ENGY","exchange":"NASDAQ","status":"ok","logoid":"expion360"}
+{"symbol":"AATD","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}

@@ -2915,3 +2915,7 @@
 {"symbol":"KACQ.U","exchange":"NYSE","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"JOHI","exchange":"NYSE","status":"ok","logoid":"perpetual-limited"}
 {"symbol":"LCLG","exchange":"NYSE","status":"ok","logoid":"vegtech"}
+{"symbol":"MITT/PD","exchange":"NYSE","status":"nologo","logoid":null}
+{"symbol":"MITT/PE","exchange":"NYSE","status":"nologo","logoid":null}
+{"symbol":"MITT/PE","exchange":"NYSE","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"MITT/PD","exchange":"NYSE","status":"nologo","logoid":null,"source":"polygon"}

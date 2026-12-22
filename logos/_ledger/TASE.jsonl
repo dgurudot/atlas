@@ -1086,3 +1086,5 @@
 {"symbol":"IN.FF19","exchange":"TASE","status":"ok","logoid":"invesco"}
 {"symbol":"HLND","exchange":"TASE","status":"nologo","logoid":null}
 {"symbol":"BRK.F1","exchange":"TASE","status":"nologo","logoid":null}
+{"symbol":"KSM.F249","exchange":"TASE","status":"nologo","logoid":null}
+{"symbol":"IN.FF20","exchange":"TASE","status":"ok","logoid":"invesco"}

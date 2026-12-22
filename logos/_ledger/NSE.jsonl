@@ -3702,3 +3702,5 @@
 {"symbol":"ATOMBERG","exchange":"NSE","status":"nologo","logoid":null}
 {"symbol":"PRISMOYO","exchange":"NSE","status":"nologo","logoid":null}
 {"symbol":"INTERISE","exchange":"NSE","status":"ok","logoid":"interise-trust-units"}
+{"symbol":"ADD","exchange":"NSE","status":"nologo","logoid":null}
+{"symbol":"DASRA","exchange":"NSE","status":"nologo","logoid":null}

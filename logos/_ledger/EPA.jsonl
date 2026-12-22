@@ -4144,3 +4144,7 @@
 {"symbol":"NOGV","exchange":"EPA","status":"ok","logoid":"natixis-etf-trust-natixis-loomis"}
 {"symbol":"NLGR","exchange":"EPA","status":"ok","logoid":"natixis-etf-trust-natixis-loomis"}
 {"symbol":"GQUI","exchange":"EPA","status":"ok","logoid":"golden-sachs-etf-trust-goldman"}
+{"symbol":"SLXUS","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"SLXWO","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"GQWI","exchange":"EPA","status":"ok","logoid":"golden-sachs-etf-trust-goldman"}
+{"symbol":"ZCASH","exchange":"EPA","status":"ok","logoid":"21shares"}

@@ -1517,3 +1517,4 @@
 {"symbol":"AQM","exchange":"TSXV","status":"nologo","logoid":null}
 {"symbol":"GOWC.P","exchange":"TSXV","status":"nologo","logoid":null}
 {"symbol":"WTWO","exchange":"TSXV","status":"nologo","logoid":null}
+{"symbol":"GOFL","exchange":"TSXV","status":"ok","logoid":"goldflare-exploration"}

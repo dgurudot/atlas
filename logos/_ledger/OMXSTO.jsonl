@@ -965,3 +965,5 @@
 {"symbol":"BINV_BTA","exchange":"OMXSTO","status":"nologo","logoid":null}
 {"symbol":"MINEST_BTA","exchange":"OMXSTO","status":"nologo","logoid":null}
 {"symbol":"INDEXO","exchange":"OMXSTO","status":"ok","logoid":"indexo"}
+{"symbol":"FLUI_BTU","exchange":"OMXSTO","status":"nologo","logoid":null}
+{"symbol":"FSPORT_BTA","exchange":"OMXSTO","status":"nologo","logoid":null}

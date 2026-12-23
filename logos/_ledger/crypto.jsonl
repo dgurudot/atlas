@@ -24087,3 +24087,6 @@
 {"symbol":"XJD","exchange":"crypto","status":"nologo","logoid":null}
 {"symbol":"STRATO","exchange":"crypto","status":"nologo","logoid":null}
 {"symbol":"BBTC","exchange":"crypto","status":"ok","logoid":"crypto/XTVCBBTC"}
+{"symbol":"IO-BA","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"IO-ANDURIL","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"NEA2","exchange":"crypto","status":"nologo","logoid":null}

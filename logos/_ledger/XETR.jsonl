@@ -5748,3 +5748,12 @@
 {"symbol":"SCCX","exchange":"XETR","status":"ok","logoid":"dws"}
 {"symbol":"SCFD","exchange":"XETR","status":"ok","logoid":"dws"}
 {"symbol":"XEZF","exchange":"XETR","status":"ok","logoid":"dws"}
+{"symbol":"INGF","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"SL01","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"SL02","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"ERPE","exchange":"XETR","status":"ok","logoid":"dws"}
+{"symbol":"ERPX","exchange":"XETR","status":"ok","logoid":"dws"}
+{"symbol":"XWRD","exchange":"XETR","status":"ok","logoid":"dws"}
+{"symbol":"XWOR","exchange":"XETR","status":"ok","logoid":"dws"}
+{"symbol":"SYSM","exchange":"XETR","status":"ok","logoid":"amundi"}
+{"symbol":"XWDF","exchange":"XETR","status":"ok","logoid":"dws"}

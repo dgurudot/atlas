@@ -5967,3 +5967,5 @@
 {"symbol":"ANGG","exchange":"NASDAQ","status":"ok","logoid":"sei-exchange-traded-fds-sei"}
 {"symbol":"ENGY","exchange":"NASDAQ","status":"ok","logoid":"expion360"}
 {"symbol":"AATD","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"EGGZ","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"EGGZ","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}

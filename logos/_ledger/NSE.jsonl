@@ -3704,3 +3704,5 @@
 {"symbol":"INTERISE","exchange":"NSE","status":"ok","logoid":"interise-trust-units"}
 {"symbol":"ADD","exchange":"NSE","status":"nologo","logoid":null}
 {"symbol":"DASRA","exchange":"NSE","status":"nologo","logoid":null}
+{"symbol":"SILLVERTON","exchange":"NSE","status":"nologo","logoid":null}
+{"symbol":"SVATANTRA","exchange":"NSE","status":"nologo","logoid":null}

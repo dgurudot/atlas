@@ -679,3 +679,8 @@
 {"symbol":"CFI_AGRNAE1","exchange":"BCS","status":"nologo","logoid":null}
 {"symbol":"AXP1","exchange":"BCS","status":"ok","logoid":"american-express"}
 {"symbol":"ABBV1","exchange":"BCS","status":"ok","logoid":"abbvie"}
+{"symbol":"CFINFR2_E","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"AAPLCL0","exchange":"BCS","status":"ok","logoid":"apple"}
+{"symbol":"C0","exchange":"BCS","status":"ok","logoid":"citigroup"}
+{"symbol":"BAPUS","exchange":"BCS","status":"ok","logoid":"credicorp"}
+{"symbol":"CFI_FTRMPE","exchange":"BCS","status":"ok","logoid":"frontal-trust-adm-gen-de-fondos-sa-frontal-trust-xepelin-deu-mex-fi-usd-f"}

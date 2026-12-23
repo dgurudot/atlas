@@ -3576,3 +3576,10 @@
 {"symbol":"TAIV","exchange":"AMEX","status":"nologo","logoid":null}
 {"symbol":"SEPQ","exchange":"AMEX","status":"ok","logoid":"stf-tactical-growth"}
 {"symbol":"TAIV","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"TMUN","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"POLS","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"TMSD","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"SPYB","exchange":"AMEX","status":"ok","logoid":"spdr-sandp500-etf-tr"}
+{"symbol":"POLS","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"TMSD","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"TMUN","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}

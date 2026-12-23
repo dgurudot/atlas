@@ -16274,3 +16274,8 @@
 {"symbol":"LOVL","exchange":"LSE","status":"ok","logoid":"sei-exchange-traded-fds-sei"}
 {"symbol":"KDFC","exchange":"LSE","status":"ok","logoid":"hanetf-icav-airline-hotel-cruise"}
 {"symbol":"QSMG","exchange":"LSE","status":"ok","logoid":"sei-exchange-traded-fds-sei"}
+{"symbol":"SERN","exchange":"LSE","status":"nologo","logoid":null}
+{"symbol":"EFRG","exchange":"LSE","status":"ok","logoid":"ishares"}
+{"symbol":"TOKI","exchange":"LSE","status":"ok","logoid":"legal-and-general"}
+{"symbol":"0M1X","exchange":"LSE","status":"ok","logoid":"nurminen-logistics-plc"}
+{"symbol":"TOKG","exchange":"LSE","status":"ok","logoid":"legal-and-general"}

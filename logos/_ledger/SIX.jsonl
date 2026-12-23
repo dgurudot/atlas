@@ -3219,3 +3219,8 @@
 {"symbol":"AAL","exchange":"SIX","status":"ok","logoid":"american-airlines-group"}
 {"symbol":"WDFS","exchange":"SIX","status":"ok","logoid":"amundi"}
 {"symbol":"WINC.USD","exchange":"SIX","status":"ok","logoid":"ishares"}
+{"symbol":"SLXUS.USD","exchange":"SIX","status":"nologo","logoid":null}
+{"symbol":"LINK","exchange":"SIX","status":"ok","logoid":"21shares"}
+{"symbol":"SAF","exchange":"SIX","status":"ok","logoid":"safran"}
+{"symbol":"FSLR.USD","exchange":"SIX","status":"ok","logoid":"first-solar"}
+{"symbol":"AQUS.USD","exchange":"SIX","status":"ok","logoid":"leonteq-n"}

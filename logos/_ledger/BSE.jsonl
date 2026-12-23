@@ -5465,3 +5465,7 @@
 {"symbol":"RDRL","exchange":"BSE","status":"ok","logoid":"shantai-industries-limited"}
 {"symbol":"METATECH","exchange":"BSE","status":"nologo","logoid":null}
 {"symbol":"PAPTECH","exchange":"BSE","status":"nologo","logoid":null}
+{"symbol":"SILLVERTON","exchange":"BSE","status":"nologo","logoid":null}
+{"symbol":"SVATANTRA","exchange":"BSE","status":"nologo","logoid":null}
+{"symbol":"SBIBSE100","exchange":"BSE","status":"ok","logoid":"sbi-mutual-fund"}
+{"symbol":"SBISENXT50","exchange":"BSE","status":"ok","logoid":"sbi-mutual-fund"}

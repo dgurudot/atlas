@@ -2751,3 +2751,5 @@
 {"symbol":"BANX11","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
 {"symbol":"BPMW16","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
 {"symbol":"SPBB11","exchange":"BMFBOVESPA","status":"ok","logoid":"banco-do-brasil"}
+{"symbol":"IVCI11","exchange":"BMFBOVESPA","status":"nologo","logoid":null}
+{"symbol":"TSOU11","exchange":"BMFBOVESPA","status":"ok","logoid":"banco-do-brasil"}

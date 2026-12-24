@@ -5757,3 +5757,10 @@
 {"symbol":"XWOR","exchange":"XETR","status":"ok","logoid":"dws"}
 {"symbol":"SYSM","exchange":"XETR","status":"ok","logoid":"amundi"}
 {"symbol":"XWDF","exchange":"XETR","status":"ok","logoid":"dws"}
+{"symbol":"XS357071291","exchange":"XETR","status":"ok","logoid":"leverage-shares"}
+{"symbol":"INGQ","exchange":"XETR","status":"nologo","logoid":null}
+{"symbol":"AEMB","exchange":"XETR","status":"ok","logoid":"amundi"}
+{"symbol":"DKBF","exchange":"XETR","status":"ok","logoid":"amundi"}
+{"symbol":"DKBQ","exchange":"XETR","status":"ok","logoid":"amundi"}
+{"symbol":"XS357071313","exchange":"XETR","status":"ok","logoid":"leverage-shares"}
+{"symbol":"EWAG","exchange":"XETR","status":"ok","logoid":"euwax-ag"}

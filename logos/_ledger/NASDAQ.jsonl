@@ -5969,3 +5969,7 @@
 {"symbol":"AATD","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"EGGZ","exchange":"NASDAQ","status":"nologo","logoid":null}
 {"symbol":"EGGZ","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"OAKH","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"QNDP","exchange":"NASDAQ","status":"ok","logoid":"spdr-sandp500-etf-tr"}
+{"symbol":"QNDB","exchange":"NASDAQ","status":"ok","logoid":"spdr-sandp500-etf-tr"}
+{"symbol":"OAKH","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}

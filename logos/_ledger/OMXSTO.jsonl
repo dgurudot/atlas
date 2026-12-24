@@ -967,3 +967,4 @@
 {"symbol":"INDEXO","exchange":"OMXSTO","status":"ok","logoid":"indexo"}
 {"symbol":"FLUI_BTU","exchange":"OMXSTO","status":"nologo","logoid":null}
 {"symbol":"FSPORT_BTA","exchange":"OMXSTO","status":"nologo","logoid":null}
+{"symbol":"BOUL_BTA","exchange":"OMXSTO","status":"nologo","logoid":null}

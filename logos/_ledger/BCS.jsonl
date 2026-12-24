@@ -684,3 +684,7 @@
 {"symbol":"C0","exchange":"BCS","status":"ok","logoid":"citigroup"}
 {"symbol":"BAPUS","exchange":"BCS","status":"ok","logoid":"credicorp"}
 {"symbol":"CFI_FTRMPE","exchange":"BCS","status":"ok","logoid":"frontal-trust-adm-gen-de-fondos-sa-frontal-trust-xepelin-deu-mex-fi-usd-f"}
+{"symbol":"CFITNC2I_E1","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFI_LSECPE0","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFI_LSECCE0","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"TRVCL","exchange":"BCS","status":"ok","logoid":"travelers"}

@@ -1518,3 +1518,5 @@
 {"symbol":"GOWC.P","exchange":"TSXV","status":"nologo","logoid":null}
 {"symbol":"WTWO","exchange":"TSXV","status":"nologo","logoid":null}
 {"symbol":"GOFL","exchange":"TSXV","status":"ok","logoid":"goldflare-exploration"}
+{"symbol":"RNTX","exchange":"TSXV","status":"nologo","logoid":null}
+{"symbol":"LCC","exchange":"TSXV","status":"ok","logoid":"pacific-booker-minerals"}

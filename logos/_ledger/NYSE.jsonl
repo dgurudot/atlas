@@ -2919,3 +2919,6 @@
 {"symbol":"MITT/PE","exchange":"NYSE","status":"nologo","logoid":null}
 {"symbol":"MITT/PE","exchange":"NYSE","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"MITT/PD","exchange":"NYSE","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"RWT/PB","exchange":"NYSE","status":"nologo","logoid":null}
+{"symbol":"BEPF/PA","exchange":"NYSE","status":"ok","logoid":"brookfield"}
+{"symbol":"RWT/PB","exchange":"NYSE","status":"nologo","logoid":null,"source":"polygon"}

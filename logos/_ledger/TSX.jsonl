@@ -3126,3 +3126,7 @@
 {"symbol":"GAL","exchange":"TSX","status":"ok","logoid":"galantas-gold"}
 {"symbol":"CHEM","exchange":"TSX","status":"ok","logoid":"chemtrade-logistics-income-fund"}
 {"symbol":"ENA","exchange":"TSX","status":"ok","logoid":"enablence-technologies"}
+{"symbol":"BEPF.PR.S","exchange":"TSX","status":"nologo","logoid":null}
+{"symbol":"BEP","exchange":"TSX","status":"ok","logoid":"brookfield"}
+{"symbol":"BEPF.PR.R","exchange":"TSX","status":"ok","logoid":"brookfield"}
+{"symbol":"BEPF.PR.M","exchange":"TSX","status":"ok","logoid":"brookfield"}

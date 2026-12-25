@@ -5973,3 +5973,6 @@
 {"symbol":"QNDP","exchange":"NASDAQ","status":"ok","logoid":"spdr-sandp500-etf-tr"}
 {"symbol":"QNDB","exchange":"NASDAQ","status":"ok","logoid":"spdr-sandp500-etf-tr"}
 {"symbol":"OAKH","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"IPXX","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"IPXXU","exchange":"NASDAQ","status":"ok","logoid":"bleichroeder-acquisition-ii"}
+{"symbol":"IPXX","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}

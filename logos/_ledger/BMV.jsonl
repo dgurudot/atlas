@@ -2943,3 +2943,5 @@
 {"symbol":"WKHS","exchange":"BMV","status":"ok","logoid":"workhorse"}
 {"symbol":"XNDU/N","exchange":"BMV","status":"ok","logoid":"dws"}
 {"symbol":"SMHC","exchange":"BMV","status":"ok","logoid":"vaneck"}
+{"symbol":"ID36/N","exchange":"BMV","status":"ok","logoid":"ishares"}
+{"symbol":"DI35/N","exchange":"BMV","status":"ok","logoid":"ishares"}

@@ -1028,3 +1028,4 @@
 {"symbol":"PRA_C","exchange":"GPW","status":"ok","logoid":"spark-vc-sa-zy-10"}
 {"symbol":"ETFOKM40P","exchange":"GPW","status":"nologo","logoid":null}
 {"symbol":"SIG","exchange":"GPW","status":"nologo","logoid":null}
+{"symbol":"PKO_C","exchange":"GPW","status":"ok","logoid":"pkobp"}

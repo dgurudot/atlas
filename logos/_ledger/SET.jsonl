@@ -2414,3 +2414,5 @@
 {"symbol":"SPICAT26","exchange":"SET","status":"nologo","logoid":null}
 {"symbol":"FINNO.R","exchange":"SET","status":"nologo","logoid":null}
 {"symbol":"FINNO","exchange":"SET","status":"nologo","logoid":null}
+{"symbol":"MVP","exchange":"SET","status":"ok","logoid":"m-vision-pcl-non-voting"}
+{"symbol":"MVP.R","exchange":"SET","status":"ok","logoid":"m-vision-pcl-non-voting"}

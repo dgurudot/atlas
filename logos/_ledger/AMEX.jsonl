@@ -3588,3 +3588,4 @@
 {"symbol":"SPYP","exchange":"AMEX","status":"ok","logoid":"spdr-sandp500-etf-tr"}
 {"symbol":"TMKR","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"TMQQ","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"CNTM","exchange":"AMEX","status":"ok","logoid":"connectm-technology-solutions"}

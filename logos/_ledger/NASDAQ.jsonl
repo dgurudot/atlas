@@ -5976,3 +5976,8 @@
 {"symbol":"IPXX","exchange":"NASDAQ","status":"nologo","logoid":null}
 {"symbol":"IPXXU","exchange":"NASDAQ","status":"ok","logoid":"bleichroeder-acquisition-ii"}
 {"symbol":"IPXX","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"AXMVV","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"FLEXV","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"MTXL","exchange":"NASDAQ","status":"ok","logoid":"pulmatrix"}
+{"symbol":"AXMVV","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"FLEXV","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}

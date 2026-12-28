@@ -700,3 +700,5 @@
 {"symbol":"CFI_FAABAE","exchange":"BCS","status":"nologo","logoid":null}
 {"symbol":"ALICORC1CL1","exchange":"BCS","status":"ok","logoid":"alicorp-saa"}
 {"symbol":"CFI_FMVPAE0","exchange":"BCS","status":"ok","logoid":"falcom-adm-general-de-fondos-sa-fdo-inv-falcom-chilean-fixed-income-m"}
+{"symbol":"CFI_FMVPBE","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFI_CICGIE1","exchange":"BCS","status":"ok","logoid":"credicorp-capital-asset-mgnt-sa-adm-fd-de-inv-capital-e-plus-series-b"}

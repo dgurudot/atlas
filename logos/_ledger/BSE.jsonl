@@ -5475,3 +5475,9 @@
 {"symbol":"DEFENCBEES","exchange":"BSE","status":"nologo","logoid":null}
 {"symbol":"HOTELPOLO","exchange":"BSE","status":"nologo","logoid":null}
 {"symbol":"UJINPHARMA","exchange":"BSE","status":"nologo","logoid":null}
+{"symbol":"ANJALILAB","exchange":"BSE","status":"nologo","logoid":null}
+{"symbol":"BIRLATR","exchange":"BSE","status":"nologo","logoid":null}
+{"symbol":"APARADVT","exchange":"BSE","status":"nologo","logoid":null}
+{"symbol":"CAPITALMKT","exchange":"BSE","status":"ok","logoid":"mirae-asset-sec"}
+{"symbol":"IVZITETF","exchange":"BSE","status":"ok","logoid":"invesco"}
+{"symbol":"SBIMSCIETF","exchange":"BSE","status":"ok","logoid":"sbi-mutual-fund"}

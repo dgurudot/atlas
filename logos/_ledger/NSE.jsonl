@@ -3712,3 +3712,7 @@
 {"symbol":"HARITIND","exchange":"NSE","status":"nologo","logoid":null}
 {"symbol":"HOTELPOLO","exchange":"NSE","status":"nologo","logoid":null}
 {"symbol":"UJINPHARMA","exchange":"NSE","status":"nologo","logoid":null}
+{"symbol":"ANJALILAB","exchange":"NSE","status":"nologo","logoid":null}
+{"symbol":"CAPITALMKT","exchange":"NSE","status":"ok","logoid":"mirae-asset-sec"}
+{"symbol":"IVZITETF","exchange":"NSE","status":"ok","logoid":"invesco"}
+{"symbol":"SBIMSCIETF","exchange":"NSE","status":"ok","logoid":"sbi-mutual-fund"}

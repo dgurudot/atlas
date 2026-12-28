@@ -24111,3 +24111,15 @@
 {"symbol":"CRS","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}
 {"symbol":"RICZ","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}
 {"symbol":"BNC4","exchange":"crypto","status":"ok","logoid":null,"source":"coingecko"}
+{"symbol":"XYZ-PERP","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"RHONA","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"XYZ-COGNITION","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"IO-UVXY","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"RERIC","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"REROC","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"RKSPI","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"XYZ-SSI","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"XYZ-THINK","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"GENOLD","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"XYZ-CRUSOE","exchange":"crypto","status":"nologo","logoid":null}
+{"symbol":"XYZ-REVOLUT","exchange":"crypto","status":"nologo","logoid":null}

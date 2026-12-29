@@ -4152,3 +4152,5 @@
 {"symbol":"NEAR-ETFP","exchange":"EPA","status":"ok","logoid":"21shares"}
 {"symbol":"HYPER","exchange":"EPA","status":"ok","logoid":"21shares"}
 {"symbol":"3CON","exchange":"EPA","status":"ok","logoid":"leverage-shares"}
+{"symbol":"YE1CB","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"ECLD","exchange":"EPA","status":"ok","logoid":"spdr-sandp500-etf-tr"}

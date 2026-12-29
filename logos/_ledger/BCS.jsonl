@@ -702,3 +702,5 @@
 {"symbol":"CFI_FMVPAE0","exchange":"BCS","status":"ok","logoid":"falcom-adm-general-de-fondos-sa-fdo-inv-falcom-chilean-fixed-income-m"}
 {"symbol":"CFI_FMVPBE","exchange":"BCS","status":"nologo","logoid":null}
 {"symbol":"CFI_CICGIE1","exchange":"BCS","status":"ok","logoid":"credicorp-capital-asset-mgnt-sa-adm-fd-de-inv-capital-e-plus-series-b"}
+{"symbol":"CFIAFE2R0","exchange":"BCS","status":"ok","logoid":"larrain-vial-activos-sa-admin-gen-fi-lv-patio-renta-inmobiliaria-i-a"}
+{"symbol":"SMSAAM1","exchange":"BCS","status":"ok","logoid":"sociedad-matriz-sa"}

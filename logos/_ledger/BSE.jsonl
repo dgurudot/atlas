@@ -5481,3 +5481,8 @@
 {"symbol":"CAPITALMKT","exchange":"BSE","status":"ok","logoid":"mirae-asset-sec"}
 {"symbol":"IVZITETF","exchange":"BSE","status":"ok","logoid":"invesco"}
 {"symbol":"SBIMSCIETF","exchange":"BSE","status":"ok","logoid":"sbi-mutual-fund"}
+{"symbol":"NEP","exchange":"BSE","status":"nologo","logoid":null}
+{"symbol":"INFRAIND","exchange":"BSE","status":"nologo","logoid":null}
+{"symbol":"PANTHAORA","exchange":"BSE","status":"ok","logoid":"jmg-ltd"}
+{"symbol":"NILKANTH","exchange":"BSE","status":"ok","logoid":"lippi-systems-ltd"}
+{"symbol":"TANDHANENG","exchange":"BSE","status":"ok","logoid":"shah-foods-ltd"}

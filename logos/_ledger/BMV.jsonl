@@ -2945,3 +2945,6 @@
 {"symbol":"SMHC","exchange":"BMV","status":"ok","logoid":"vaneck"}
 {"symbol":"ID36/N","exchange":"BMV","status":"ok","logoid":"ishares"}
 {"symbol":"DI35/N","exchange":"BMV","status":"ok","logoid":"ishares"}
+{"symbol":"HPRA/N","exchange":"BMV","status":"ok","logoid":"hsbc"}
+{"symbol":"BRKR","exchange":"BMV","status":"ok","logoid":"bruker"}
+{"symbol":"STM1/N","exchange":"BMV","status":"ok","logoid":"stmicroelectronics"}

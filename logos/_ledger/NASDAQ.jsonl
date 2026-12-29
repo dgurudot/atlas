@@ -5981,3 +5981,11 @@
 {"symbol":"MTXL","exchange":"NASDAQ","status":"ok","logoid":"pulmatrix"}
 {"symbol":"AXMVV","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"FLEXV","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"EIGQ","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"AMBX","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"HTI","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"GLTK","exchange":"NASDAQ","status":"nologo","logoid":null}
+{"symbol":"GLTK","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"AMBX","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"EIGQ","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"HTI","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}

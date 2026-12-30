@@ -1691,3 +1691,5 @@
 {"symbol":"WELLC","exchange":"BCBA","status":"nologo","logoid":null}
 {"symbol":"SSO.CI","exchange":"BCBA","status":"nologo","logoid":null}
 {"symbol":"QLDD","exchange":"BCBA","status":"nologo","logoid":null}
+{"symbol":"EDNB","exchange":"BCBA","status":"ok","logoid":"emp-dis-nor-edenor"}
+{"symbol":"TGSUB","exchange":"BCBA","status":"ok","logoid":"transport-gas-sur"}

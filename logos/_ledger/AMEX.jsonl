@@ -3589,3 +3589,7 @@
 {"symbol":"TMKR","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"TMQQ","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"CNTM","exchange":"AMEX","status":"ok","logoid":"connectm-technology-solutions"}
+{"symbol":"CBIF","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"SPDI","exchange":"AMEX","status":"ok","logoid":"sp-funds"}
+{"symbol":"SPUR","exchange":"AMEX","status":"ok","logoid":"sp-funds"}
+{"symbol":"CBIF","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}

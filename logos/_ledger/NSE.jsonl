@@ -3717,3 +3717,7 @@
 {"symbol":"IVZITETF","exchange":"NSE","status":"ok","logoid":"invesco"}
 {"symbol":"SBIMSCIETF","exchange":"NSE","status":"ok","logoid":"sbi-mutual-fund"}
 {"symbol":"ECOFUEL","exchange":"NSE","status":"nologo","logoid":null}
+{"symbol":"KBUILD","exchange":"NSE","status":"nologo","logoid":null}
+{"symbol":"SDE","exchange":"NSE","status":"nologo","logoid":null}
+{"symbol":"SUPREET","exchange":"NSE","status":"nologo","logoid":null}
+{"symbol":"TCIEXG","exchange":"NSE","status":"ok","logoid":"tci-express"}

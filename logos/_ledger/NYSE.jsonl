@@ -2922,3 +2922,7 @@
 {"symbol":"RWT/PB","exchange":"NYSE","status":"nologo","logoid":null}
 {"symbol":"BEPF/PA","exchange":"NYSE","status":"ok","logoid":"brookfield"}
 {"symbol":"RWT/PB","exchange":"NYSE","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"KBR/I","exchange":"NYSE","status":"nologo","logoid":null}
+{"symbol":"TZIC/I","exchange":"NYSE","status":"nologo","logoid":null}
+{"symbol":"TZIC/I","exchange":"NYSE","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"KBR/I","exchange":"NYSE","status":"nologo","logoid":null,"source":"polygon"}

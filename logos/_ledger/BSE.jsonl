@@ -5486,3 +5486,9 @@
 {"symbol":"PANTHAORA","exchange":"BSE","status":"ok","logoid":"jmg-ltd"}
 {"symbol":"NILKANTH","exchange":"BSE","status":"ok","logoid":"lippi-systems-ltd"}
 {"symbol":"TANDHANENG","exchange":"BSE","status":"ok","logoid":"shah-foods-ltd"}
+{"symbol":"KBUILD","exchange":"BSE","status":"nologo","logoid":null}
+{"symbol":"SDE","exchange":"BSE","status":"nologo","logoid":null}
+{"symbol":"MAHARAJA","exchange":"BSE","status":"nologo","logoid":null}
+{"symbol":"SUPREET","exchange":"BSE","status":"nologo","logoid":null}
+{"symbol":"NDRINVIT","exchange":"BSE","status":"ok","logoid":"ndr-invit-trust"}
+{"symbol":"TCIEXG","exchange":"BSE","status":"ok","logoid":"tci-express"}

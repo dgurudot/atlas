@@ -704,3 +704,10 @@
 {"symbol":"CFI_CICGIE1","exchange":"BCS","status":"ok","logoid":"credicorp-capital-asset-mgnt-sa-adm-fd-de-inv-capital-e-plus-series-b"}
 {"symbol":"CFIAFE2R0","exchange":"BCS","status":"ok","logoid":"larrain-vial-activos-sa-admin-gen-fi-lv-patio-renta-inmobiliaria-i-a"}
 {"symbol":"SMSAAM1","exchange":"BCS","status":"ok","logoid":"sociedad-matriz-sa"}
+{"symbol":"CFI_GREYIE","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFI_BAP8RE","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFI_BA5P3E","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFI_HPH3BE1","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFI_HSQVIE","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFI_LCPHBE","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"CFILVRIN_O0","exchange":"BCS","status":"ok","logoid":"larrain-vial-activos-sa-admin-gen-fi-lv-patio-renta-inmobiliaria-i-a"}

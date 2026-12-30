@@ -4154,3 +4154,5 @@
 {"symbol":"3CON","exchange":"EPA","status":"ok","logoid":"leverage-shares"}
 {"symbol":"YE1CB","exchange":"EPA","status":"nologo","logoid":null}
 {"symbol":"ECLD","exchange":"EPA","status":"ok","logoid":"spdr-sandp500-etf-tr"}
+{"symbol":"JEUR","exchange":"EPA","status":"ok","logoid":"jpmorgan"}
+{"symbol":"UIGB-EUR","exchange":"EPA","status":"ok","logoid":"uti-asset-management"}

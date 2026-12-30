@@ -1034,3 +1034,5 @@
 {"symbol":"ETFPZUWORLD_C","exchange":"GPW","status":"ok","logoid":"pzu"}
 {"symbol":"BMC_C","exchange":"GPW","status":"ok","logoid":"bumech"}
 {"symbol":"PEO_C","exchange":"GPW","status":"ok","logoid":"pekao"}
+{"symbol":"ETFBM40TR_C","exchange":"GPW","status":"ok","logoid":"agiofunds"}
+{"symbol":"JMT_C","exchange":"GPW","status":"ok","logoid":"j-martins-sgps"}

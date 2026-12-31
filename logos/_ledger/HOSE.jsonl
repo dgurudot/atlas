@@ -640,3 +640,9 @@
 {"symbol":"VIF","exchange":"HOSE","status":"ok","logoid":"viet-nam-forestry"}
 {"symbol":"X20","exchange":"HOSE","status":"ok","logoid":"x20-jsc"}
 {"symbol":"WCS","exchange":"HOSE","status":"ok","logoid":"west-coach-station"}
+{"symbol":"SGC","exchange":"HOSE","status":"ok","logoid":"sa-giang-import-export"}
+{"symbol":"SEB","exchange":"HOSE","status":"ok","logoid":"mien-trung-power-inv-and-dev-jsc"}
+{"symbol":"TFC","exchange":"HOSE","status":"ok","logoid":"trang"}
+{"symbol":"VDL","exchange":"HOSE","status":"ok","logoid":"lam-dong-foodstuffs-jsc"}
+{"symbol":"PV2","exchange":"HOSE","status":"ok","logoid":"pv2-investment-jsc"}
+{"symbol":"TDT","exchange":"HOSE","status":"ok","logoid":"tdt-investment-and-development-jsc"}

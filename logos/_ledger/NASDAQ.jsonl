@@ -5989,3 +5989,4 @@
 {"symbol":"AMBX","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"EIGQ","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"HTI","exchange":"NASDAQ","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"LGCY","exchange":"NASDAQ","status":"ok","logoid":"legacy-education"}

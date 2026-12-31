@@ -1036,3 +1036,6 @@
 {"symbol":"PEO_C","exchange":"GPW","status":"ok","logoid":"pekao"}
 {"symbol":"ETFBM40TR_C","exchange":"GPW","status":"ok","logoid":"agiofunds"}
 {"symbol":"JMT_C","exchange":"GPW","status":"ok","logoid":"j-martins-sgps"}
+{"symbol":"ATD_C","exchange":"GPW","status":"ok","logoid":"atende"}
+{"symbol":"VISA_C","exchange":"GPW","status":"ok","logoid":"visa"}
+{"symbol":"FTE_C","exchange":"GPW","status":"ok","logoid":"forte"}

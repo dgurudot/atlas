@@ -1693,3 +1693,5 @@
 {"symbol":"QLDD","exchange":"BCBA","status":"nologo","logoid":null}
 {"symbol":"EDNB","exchange":"BCBA","status":"ok","logoid":"emp-dis-nor-edenor"}
 {"symbol":"TGSUB","exchange":"BCBA","status":"ok","logoid":"transport-gas-sur"}
+{"symbol":"BMFMD","exchange":"BCBA","status":"nologo","logoid":null}
+{"symbol":"BMFMF","exchange":"BCBA","status":"nologo","logoid":null}

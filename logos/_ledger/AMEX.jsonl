@@ -3593,3 +3593,5 @@
 {"symbol":"SPDI","exchange":"AMEX","status":"ok","logoid":"sp-funds"}
 {"symbol":"SPUR","exchange":"AMEX","status":"ok","logoid":"sp-funds"}
 {"symbol":"CBIF","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
+{"symbol":"AUSE","exchange":"AMEX","status":"ok","logoid":"vident"}
+{"symbol":"AIDI","exchange":"AMEX","status":"ok","logoid":"vident"}

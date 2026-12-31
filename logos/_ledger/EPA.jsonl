@@ -4156,3 +4156,6 @@
 {"symbol":"ECLD","exchange":"EPA","status":"ok","logoid":"spdr-sandp500-etf-tr"}
 {"symbol":"JEUR","exchange":"EPA","status":"ok","logoid":"jpmorgan"}
 {"symbol":"UIGB-EUR","exchange":"EPA","status":"ok","logoid":"uti-asset-management"}
+{"symbol":"CHILL","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"YIEMS","exchange":"EPA","status":"nologo","logoid":null}
+{"symbol":"GQEI","exchange":"EPA","status":"ok","logoid":"golden-sachs-etf-trust-goldman"}

@@ -1039,3 +1039,4 @@
 {"symbol":"ATD_C","exchange":"GPW","status":"ok","logoid":"atende"}
 {"symbol":"VISA_C","exchange":"GPW","status":"ok","logoid":"visa"}
 {"symbol":"FTE_C","exchange":"GPW","status":"ok","logoid":"forte"}
+{"symbol":"ROB_C","exchange":"GPW","status":"nologo","logoid":null}

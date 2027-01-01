@@ -1522,3 +1522,5 @@
 {"symbol":"LCC","exchange":"TSXV","status":"ok","logoid":"pacific-booker-minerals"}
 {"symbol":"SSA","exchange":"TSXV","status":"ok","logoid":"spectra-products"}
 {"symbol":"GIG","exchange":"TSXV","status":"ok","logoid":"xau-resources"}
+{"symbol":"MJOR","exchange":"TSXV","status":"nologo","logoid":null}
+{"symbol":"IMC","exchange":"TSXV","status":"ok","logoid":"ibero-mining"}

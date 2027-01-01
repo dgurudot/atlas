@@ -2951,3 +2951,6 @@
 {"symbol":"KRX/N","exchange":"BMV","status":"ok","logoid":"kingspan"}
 {"symbol":"LOFF","exchange":"BMV","status":"ok","logoid":"direxion"}
 {"symbol":"QAT","exchange":"BMV","status":"ok","logoid":"ishares"}
+{"symbol":"AEG/N","exchange":"BMV","status":"ok","logoid":"aegon"}
+{"symbol":"SNX1","exchange":"BMV","status":"ok","logoid":"synnex"}
+{"symbol":"EQH","exchange":"BMV","status":"ok","logoid":"axa-equitable-hldgs"}

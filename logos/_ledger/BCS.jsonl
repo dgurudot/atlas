@@ -717,3 +717,6 @@
 {"symbol":"HAL","exchange":"BCS","status":"ok","logoid":"halliburton"}
 {"symbol":"CFI_LGTVAE","exchange":"BCS","status":"ok","logoid":"ameris-capital"}
 {"symbol":"ECOPTRLCL0","exchange":"BCS","status":"ok","logoid":"ecopetrol"}
+{"symbol":"NKE0","exchange":"BCS","status":"ok","logoid":"nike"}
+{"symbol":"CFI_BDPRAU","exchange":"BCS","status":"ok","logoid":"bice-inversiones-administradora-gen-bice-alternativos-fi"}
+{"symbol":"ALMENDRAL0","exchange":"BCS","status":"ok","logoid":"almendral-sa"}

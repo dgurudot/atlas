@@ -646,3 +646,7 @@
 {"symbol":"VDL","exchange":"HOSE","status":"ok","logoid":"lam-dong-foodstuffs-jsc"}
 {"symbol":"PV2","exchange":"HOSE","status":"ok","logoid":"pv2-investment-jsc"}
 {"symbol":"TDT","exchange":"HOSE","status":"ok","logoid":"tdt-investment-and-development-jsc"}
+{"symbol":"HDX","exchange":"HOSE","status":"nologo","logoid":null}
+{"symbol":"PRE","exchange":"HOSE","status":"ok","logoid":"ha-noi-reinsurance-jsc"}
+{"symbol":"VMS","exchange":"HOSE","status":"ok","logoid":"vietnam-maritime-d"}
+{"symbol":"TTT","exchange":"HOSE","status":"ok","logoid":"tay-ninh-tourist-trading-jsc"}

@@ -3595,3 +3595,6 @@
 {"symbol":"CBIF","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}
 {"symbol":"AUSE","exchange":"AMEX","status":"ok","logoid":"vident"}
 {"symbol":"AIDI","exchange":"AMEX","status":"ok","logoid":"vident"}
+{"symbol":"TBFB","exchange":"AMEX","status":"nologo","logoid":null}
+{"symbol":"AUSB","exchange":"AMEX","status":"ok","logoid":"vident"}
+{"symbol":"TBFB","exchange":"AMEX","status":"nologo","logoid":null,"source":"polygon"}

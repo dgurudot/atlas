@@ -720,3 +720,5 @@
 {"symbol":"NKE0","exchange":"BCS","status":"ok","logoid":"nike"}
 {"symbol":"CFI_BDPRAU","exchange":"BCS","status":"ok","logoid":"bice-inversiones-administradora-gen-bice-alternativos-fi"}
 {"symbol":"ALMENDRAL0","exchange":"BCS","status":"ok","logoid":"almendral-sa"}
+{"symbol":"AACBX","exchange":"BCS","status":"nologo","logoid":null}
+{"symbol":"AACBX1","exchange":"BCS","status":"nologo","logoid":null}
